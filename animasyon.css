@@ -1,0 +1,71 @@
+/* Deprem animasyonu - footer şeridi (v2: kayan panel yok) */
+
+/* Şerit: istatistiklerin devamında aynı satırda koyu pill; sığmazsa kendi içinde sarar */
+.anim-strip {
+  display: flex; align-items: center; flex-wrap: wrap; gap: 4px 8px;
+  flex: 1 1 560px; min-width: 0;
+  background: #f4f6fa; color: #1f2a44; border-radius: 8px;
+  /*padding: 4px 8px; box-shadow: 0 1px 4px rgba(0,0,0,.25);*/
+  font-size: .75rem;
+}
+
+/* Sol: tarih + lokasyon (sığmazsa üç nokta, tamamı tooltip'te) */
+.anim-left { display: flex; align-items: center; gap: 5px; flex: 1 1 160px; min-width: 60px; }
+.anim-left i { opacity: .65; }
+.anim-left .anim-date { font-weight: 600; font-size: .76rem; white-space: nowrap; }
+.anim-left .anim-loc {
+  font-size: .7rem; opacity: .8; min-width: 0;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+}
+
+/* Orta: sayaç + ilerleme kaydırıcısı (kalan yeri doldurur) */
+.anim-center { display: flex; align-items: center; gap: 8px; flex: 2 1 160px; min-width: 130px; }
+.anim-count { font-size: .7rem; opacity: .8; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.anim-center .form-range.anim-range { flex: 1; min-width: 70px; margin: 0; height: 1.1rem; }
+.anim-range::-webkit-slider-thumb { background-color: #ffc107; }
+.anim-range::-moz-range-thumb { background-color: #ffc107; }
+
+/* Sağ: simge butonlar + hız seçimi (etiketler tooltip'te) */
+.anim-right { display: flex; align-items: center; gap: 4px; flex: 0 0 auto; }
+.anim-btn {
+  width: 28px; height: 28px; padding: 0; border-radius: 7px;
+  border: 1px solid rgba(255,255,255,.22); background: rgba(255,255,255,.09);
+  color: #1f2a44; font-size: .9rem; line-height: 1; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.anim-btn:hover { background: rgba(255,255,255,.22); }
+.anim-btn:disabled { opacity: .35; cursor: default; }
+.anim-btn.anim-play { background: #ffc107; border-color: #ffc107; color: #1f2a44; }
+.anim-btn.anim-play:hover { background: #ffca2c; }
+.anim-btn.anim-play:disabled { opacity: .85; }
+.anim-speed {
+  width: auto; max-width: 130px; margin-left: 4px; padding: 3px 6px;
+  font-size: .7rem; color: #1f2a44;
+  background: rgba(255,255,255,.09); border: 1px solid rgba(255,255,255,.22); border-radius: 7px;
+}
+.anim-speed option { color: #1f2a44; background: #1f2a44; }
+
+@media (max-width: 768px) {
+  .anim-right { margin-left: 0; }
+  .anim-center { order: 3; flex-basis: 100%; } /* dar ekranda: satır 1 tarih+yer, satır 2 kaydırıcı, satır 3 butonlar */
+  .anim-right { order: 2; flex: 1; justify-content: flex-end; }
+}
+
+/* Görünür olan deprem: opaklık 0 -> 1 ve büyükten küçüğe "pop" */
+#map path.anim-pop {
+  transform-box: fill-box; transform-origin: center;
+  animation: animPop .7s ease-out both;
+}
+/* En son görünen deprem vurgulu */
+#map path.anim-last { stroke: #1f2a44; stroke-width: 3px; }
+@keyframes animPop {
+  0%   { opacity: 0; transform: scale(3.2); }
+  50%  { opacity: 1; }
+  100% { opacity: 1; transform: scale(1); }
+}
+
+.anim-toast {
+  position: fixed; bottom: 84px; left: 50%; transform: translateX(-50%);
+  background: #000; color: #1f2a44; padding: 8px 16px; border-radius: 8px;
+  z-index: 9999; font-size: 14px; max-width: 90%; text-align: center;
+}

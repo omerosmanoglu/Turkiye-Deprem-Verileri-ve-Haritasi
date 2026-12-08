@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<configuration>
+
+  <appSettings>
+    <add key="sifre" value="BURAYA_PAROLA_YAZ_YENI_DEPREM_VERILERINI_CEKMEK_ICIN" />
+    <add key="MaxRadiusKm" value="1000" />
+    <add key="MaxLimit" value="30000" />
+  </appSettings>
+
+	<connectionStrings>
+		<add name="DepremDB" connectionString="Data Source=BURAYA_SUNUCU_ADRESİNİ_YAZ;Initial Catalog=BURAYA_VERİTABANI_ADRESİNİ_YAZ;User ID=BURAYA_KULLANICI_ADINIZ;Password=BURAYA_PAROLANIZ;MultipleActiveResultSets=true;" providerName="System.Data.SqlClient" />
+	</connectionStrings>
+  
+  
+  <system.web>
+    <compilation debug="false" targetFramework="4.8" />
+    <httpRuntime targetFramework="4.8" />
+    <customErrors mode="RemoteOnly" />
+  </system.web>
+</configuration>

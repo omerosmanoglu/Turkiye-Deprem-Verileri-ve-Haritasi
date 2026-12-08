@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Deprem Araştırma Haritası</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/MarkerCluster.Default.css">
+<link rel="stylesheet" href="deprem-harita.css">
+<link rel="stylesheet" href="animasyon.css">
+</head>
+<body>
+<div id="app" class="app">
+
+  <header class="topbar">
+    <div class="input-group input-group-sm search-group">
+      <button class="btn btn-light" @click="locateMe" title="Konumum"><i class="bi bi-geo-alt-fill"></i></button>
+      <input type="search" class="form-control" v-model="query" @keyup.enter="searchPlace" autocomplete="off"
+             placeholder="Nasrullah Cami, Kastamonu  veya  41.37715, 33.77529">
+      <button class="btn btn-light" @click="searchPlace" :disabled="searching || !query.trim()" title="Ara">
+        <span v-if="searching" class="spinner-border spinner-border-sm"></span><i v-else class="bi bi-search"></i></button>
+    </div>
+    <div class="input-group input-group-sm tools">
+      <button class="btn btn-light" @click="goHome" title="Türkiye geneli"><i class="bi bi-house-fill"></i><span class="lbl"></span></button>
+      <button class="btn" :class="faultsOn ? 'btn-warning' : 'btn-light'" :disabled="faultsLoading" @click="toggleFaults" title="Fayları göster">
+        <i class="bi bi-bezier2"></i><span class="lbl"> {{ faultsOn ? 'Gizle' : 'Göster' }}</span></button>
+      <select class="form-select basemap" v-model="settings.baseMap" @change="changeBase" title="Harita türü">
+        <option v-for="b in baseOptions" :key="b.id" :value="b.id">{{ b.name }}</option>
+      </select>
+      <button class="btn btn-light" @click="clearAll" title="Temizle"><i class="bi bi-trash3-fill"></i><span class="lbl"></span></button>
+      <button class="btn btn-light" :disabled="!center" @click="openReport" title="Rapor"><i class="bi bi-file-earmark-bar-graph-fill"></i><span class="lbl"> Rapor</span></button>
+      <button class="btn btn-light" title="Animasyon Başlat" id="animasyonBaslat"><i class="bi bi-play-circle-fill"></i><span class="lbl"></span></button>
+      <button class="btn btn-light" @click="openImport" title="Veri Çek"><i class="bi bi-cloud-download-fill"></i><span class="lbl"> </span></button>
+      <button class="btn btn-light" @click="openSettings" title="Ayarlar"><i class="bi bi-gear-fill"></i><span class="lbl"></span></button>      
+    </div>
+    <div class="brand brand-r d-none d-xl-block">Deprem Araştırma Haritası</div>
+  </header>
+
+  <div class="map-wrap">
+    <div id="map"></div>
+    <div class="loading" v-if="loading || faultsLoading"><div class="spinner-border text-light" role="status"></div></div>
+    <div class="alert alert-danger error" v-if="error">{{ error }}</div>
+    <div class="hint" v-if="!center">Deprem aramak için haritada bir noktaya tıklayın.</div>
+  </div>
+
+  <footer class="info">
+    <div class="stat-row">
+      <div class="item tip" data-tip="Merkez (enlem, boylam)"><i class="bi bi-crosshair"></i>
+        <b>{{ center ? fmt(center.lat,4) + ', ' + fmt(center.lng,4) : '-' }}</b></div>
+      <div class="item tip" data-tip="Arama yarıçapı"><i class="bi bi-record-circle"></i>
+        <b>{{ settings.radiusKm }} km</b></div>
+      <div class="item tip" data-tip="Bulunan toplam deprem"><i class="bi bi-stack"></i>
+        <b>{{ result ? result.totalCount : '-' }}</b></div>
+
+      <div class="item tip" data-tip="En büyük büyüklük"><i class="bi bi-arrow-up-circle-fill"></i>
+        <b>{{ stats ? fmt(stats.maxMagnitude,1) : '-' }}</b></div>
+      <div class="item tip" data-tip="Ortalama büyüklük"><i class="bi bi-activity"></i>
+        <b>{{ stats ? fmt(stats.avgMagnitude,2) : '-' }}</b></div>
+      <div class="item tip" data-tip="Ortalama derinlik"><i class="bi bi-layers-fill"></i>
+        <b>{{ stats ? fmt(stats.avgDepth,1) + ' km' : '-' }}</b></div>
+      <div class="item tip" v-if="stats && stats.biggest"
+           :data-tip="'En büyük: M' + fmt(stats.biggest.buyukluk,1) + ' · ' + stats.biggest.lokasyon + ' · ' + stats.biggest.zaman.substring(0,10)">
+        <i class="bi bi-award-fill"></i><b>M{{ fmt(stats.biggest.buyukluk,1) }}</b></div>
+    </div>
+    <div class="anim-strip" id="animasyonBolumu"></div>
+  </footer>
+
+  <!-- Ayarlar modalı -->
+  <div class="modal fade" id="settingsModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-lg modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header"><h5 class="modal-title">Ayarlar</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+        <div class="modal-body">
+          <div class="alert alert-info py-2 small">
+            Site için izin verilen Maksimum Deprem Sayısı: <b>{{ limits.maxLimit }}</b> · Maksimum Yarıçap: <b>{{ limits.maxRadiusKm }} km</b>.
+            Bu değerleri değiştirmek için uygulamayı indirip kendi sunucunuza yüklemeniz gerekir.
+          </div>
+          <div class="alert py-2 small" :class="saveTried ? 'alert-danger' : 'alert-warning'" v-if="limitWarn">{{ limitWarn }}</div>
+          <h6>Arama</h6>
+          <div class="row g-2 mb-3">
+            <div class="col-md-4"><label class="form-label">Yarıçap (km)</label>
+              <select class="form-select" v-model.number="draft.radiusKm">
+                <option v-for="r in radiusOptions" :value="r">{{ r }}</option></select></div>
+            <div class="col-md-4"><label class="form-label">Başlangıç tarihi</label>
+              <input type="date" class="form-control" v-model="draft.startDate"></div>
+            <div class="col-md-4"><label class="form-label">Bitiş tarihi</label>
+              <input type="date" class="form-control" v-model="draft.endDate"></div>
+          </div>
+          <h6>Deprem filtreleri</h6>
+          <div class="row g-2 mb-3">
+            <div class="col-6 col-md-3"><label class="form-label">Min büyüklük</label>
+              <input type="number" step="0.1" class="form-control" v-model.number="draft.minMag"></div>
+            <div class="col-6 col-md-3"><label class="form-label">Max büyüklük</label>
+              <input type="number" step="0.1" class="form-control" v-model.number="draft.maxMag"></div>
+            <div class="col-6 col-md-3"><label class="form-label">Min derinlik (km)</label>
+              <input type="number" step="1" class="form-control" v-model.number="draft.minDepth"></div>
+            <div class="col-6 col-md-3"><label class="form-label">Max derinlik (km)</label>
+              <input type="number" step="1" class="form-control" v-model.number="draft.maxDepth"></div>
+          </div>
+          <h6>Görüntüleme</h6>
+          <div class="row g-2 mb-3">
+            <div class="col-6"><div class="form-check"><input class="form-check-input" type="checkbox" id="c1" v-model="draft.showPoints"><label class="form-check-label" for="c1">Deprem noktalarını göster</label></div></div>
+            <div class="col-6"><div class="form-check"><input class="form-check-input" type="checkbox" id="c2" v-model="draft.cluster"><label class="form-check-label" for="c2">Kümeleme kullan</label></div></div>
+            <div class="col-6"><div class="form-check"><input class="form-check-input" type="checkbox" id="c3" v-model="draft.heat"><label class="form-check-label" for="c3">Isı haritası kullan</label></div></div>
+            <div class="col-6"><div class="form-check"><input class="form-check-input" type="checkbox" id="c4" v-model="draft.colorByMag"><label class="form-check-label" for="c4">Büyüklüğe göre renk</label></div></div>
+          </div>
+          <h6>Diğer</h6>
+          <div class="row g-2">
+            <div class="col-6 col-md-3"><label class="form-label">Maks. sonuç: <b>{{ draft.limit }}</b></label>
+              <input type="range" class="form-range" min="0" max="500" step="1"
+                     :value="limitToIdx(draft.limit)" @input="draft.limit = idxToLimit($event.target.value)"></div>
+            <div class="col-6 col-md-3"><label class="form-label">Başlangıç enlem</label>
+              <input type="number" step="0.01" class="form-control" v-model.number="draft.initLat"></div>
+            <div class="col-6 col-md-3"><label class="form-label">Başlangıç boylam</label>
+              <input type="number" step="0.01" class="form-control" v-model.number="draft.initLng"></div>
+            <div class="col-6 col-md-3"><label class="form-label">Yakınlaştırma</label>
+              <input type="number" min="2" max="18" class="form-control" v-model.number="draft.initZoom"></div>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button class="btn btn-outline-secondary me-auto" @click="resetSettings">Varsayılana dön</button>
+          <button class="btn btn-light" data-bs-dismiss="modal">İptal</button>
+          <button class="btn btn-primary" @click="saveSettings">Kaydet</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Veri Çek modalı -->
+  <div class="modal fade" id="importModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered"><div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title"><i class="bi bi-cloud-download-fill"></i> Veri Çek</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body">
+        <div class="row g-2">
+          <div class="col-12"><label class="form-label">Şifre</label>
+            <input type="password" class="form-control" v-model="imp.password" autocomplete="off" @keyup.enter="runImport"></div>
+          <div class="col-6"><label class="form-label">Başlangıç tarihi</label>
+            <input type="date" class="form-control" v-model="imp.start"></div>
+          <div class="col-6"><label class="form-label">Bitiş tarihi</label>
+            <input type="date" class="form-control" v-model="imp.end"></div>
+        </div>
+        <div class="form-text mt-2">Kandilli'den aylık XML indirilir. Seçilen aralıkta verisi olan aylar silinip yeniden yazılır. Uzun aralıklar birkaç dakika sürebilir.</div>
+        <div class="alert alert-danger mt-3 mb-0 py-2" v-if="imp.error">{{ imp.error }}</div>
+        <div class="table-responsive mt-3" v-if="imp.table">
+          <table class="table table-sm table-striped rpt">
+            <thead><tr><th v-for="(c, ci) in imp.table.columns" :key="ci">{{ c }}</th></tr></thead>
+            <tbody><tr v-for="(row, ri) in imp.table.rows" :key="ri">
+              <td v-for="(v, ci) in row" :key="ci" :class="{ 'text-danger': String(v).indexOf('HATA') === 0 }">{{ cell(v, imp.table.columns[ci]) }}</td></tr></tbody>
+            <tfoot v-if="imp.total"><tr class="fw-bold"><td colspan="2">Toplam</td><td>{{ cell(imp.total.ek, '') }}</td><td>{{ cell(imp.total.sil, '') }}</td></tr></tfoot>
+          </table>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-light" data-bs-dismiss="modal">Kapat</button>
+        <button class="btn btn-primary" :disabled="imp.loading" @click="runImport">
+          <span v-if="imp.loading" class="spinner-border spinner-border-sm"></span> Veri Çek</button>
+      </div>
+    </div></div>
+  </div>
+
+  <!-- Rapor modalı -->
+  <div class="modal fade" id="reportModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-xl modal-dialog-scrollable"><div class="modal-content">
+      <div class="modal-header"><h5 class="modal-title">Deprem Raporu
+        <small class="text-muted" v-if="center">({{ fmt(center.lat,4) }}, {{ fmt(center.lng,4) }} · {{ settings.radiusKm }} km)</small></h5>
+        <div class="ms-auto me-2"><button class="btn btn-sm btn-outline-secondary" :disabled="report.loading || !report.tables.length" @click="printReport" title="Yazdır"><i class="bi bi-printer-fill"></i><span class="d-none d-sm-inline"> Yazdır</span></button></div>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button></div>
+      <div class="modal-body" id="reportBody">
+        <div v-if="report.loading" class="text-center p-4"><div class="spinner-border"></div></div>
+        <div class="alert alert-danger" v-if="report.error">{{ report.error }}</div>
+        <div v-for="(t, i) in report.tables" :key="i" class="mb-4">
+          <h6>{{ t.title }}</h6>
+          <div class="table-responsive">
+            <table v-if="t.vertical" class="table table-sm table-striped rpt"><tbody>
+              <tr v-for="(c, ci) in t.columns" :key="ci"><th class="w-25">{{ c }}</th><td>{{ cell(t.rows[0][ci], c) }}</td></tr>
+            </tbody></table>
+            <table v-else class="table table-sm table-striped table-hover rpt">
+              <thead><tr><th v-for="(c, ci) in t.columns" :key="ci">{{ c }}</th></tr></thead>
+              <tbody><tr v-for="(row, ri) in t.rows" :key="ri"><td v-for="(v, ci) in row" :key="ci">{{ cell(v, t.columns[ci]) }}</td></tr></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </div></div>
+  </div>
+</div>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.prod.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.markercluster/1.5.3/leaflet.markercluster.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet.heat/0.2.0/leaflet-heat.js"></script>
+<script src="deprem-harita.js"></script>
+<script src="animasyon.js"></script>
+</body>
+</html>
