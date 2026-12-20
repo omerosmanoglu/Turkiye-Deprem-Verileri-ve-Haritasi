@@ -1,0 +1,945 @@
+#EventID|Time|Latitude|Longitude|Depth/km|Author|Catalog|Contributor|ContributorID|MagType|Magnitude|MagAuthor|EventLocationName|EventType
+quakeml:eu.ahead/event/10100100_0000_000|1010-01---|41.008|28.980||AHEAD|EPICAv1.1|GUICO005; SOYAL981||Mw|5.36|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/10100309_0000_000|1010-03-09|41.008|28.980||AHEAD|EPICAv1.1|GUICO005; PAPA003||Mw|5.88|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/10261204_0000_000|1026-12-04|41.008|28.980||AHEAD|EPICAv1.1|GUICO005||Mw|6.24|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/10320813_1745_000|1032-08-13T17:45:--|41.008|28.980||AHEAD|EPICAv1.1|GUICO005; SOYAL981||Mw|5.43|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/10330306_0715_000|1033-03-06T07:15:--|41.008|28.980||AHEAD|EPICAv1.1|GUICO005; SOYAL981||Mw|5.74|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/10350500_0000_000|1035-05---|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/10361218_1930_000|1036-12-18T19:30:--|41.012|28.976||AHEAD|EPICAv1.1|GUICO005||Mw|5.18|EPICAv1.1|Istanbul TR|earthquake
+quakeml:eu.ahead/event/10371102_0000_000|1037-11-02|40.800|28.700||AHEAD|EPICAv1.1|GUICO005; PAPA003|||||Istanbul|earthquake
+quakeml:eu.ahead/event/10380000_0000_000|1038------|41.008|28.980||AHEAD|EPICAv1.1|GUICO005; SOYAL981||Mw|6.03|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/10400202_0000_000|1040-02-02|38.416|27.137||AHEAD|EPICAv1.1|GUICO005; PAPA003||Mw|6.52|EPICAv1.1|Smyrna|earthquake
+quakeml:eu.ahead/event/10410610_1745_000|1041-06-10T17:45:--|41.008|28.980||AHEAD|EPICAv1.1|GUICO005; SOYAL981||Mw|6.14|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/10560000_0000_000|1056------|38.400|27.150||AHEAD|EPICAv1.1|SOYAL981|||||Izmir and vicinity|earthquake
+quakeml:eu.ahead/event/10630219_0000_000|1063-02-19|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981|||||Istanbul|earthquake
+quakeml:eu.ahead/event/10630923_0000_000|1063-09-23|40.867|27.411||AHEAD|EPICAv1.1|GUICO005; PAPA003||Mw|7.15|EPICAv1.1|Sea of Marmara|earthquake
+quakeml:eu.ahead/event/10650000_0000_000|1065------|40.433|29.728||AHEAD|EPICAv1.1|GUICO005; PAPA003||Mw|6.73|EPICAv1.1|Iznik|earthquake
+quakeml:eu.ahead/event/10901206_1000_000|1090-12-06T10:--:--|41.008|28.980||AHEAD|EPICAv1.1|GUICO005; PAPA003||Mw|6.26|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/11070212_0300_000|1107-02-12T03:--:--|45.700|26.600|150|AHEAD|EPICAv1.1|ONAL999||Mw|7.10|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/11221000_0000_000|1122-10---|45.700|26.600|150|AHEAD|EPICAv1.1|ONAL999||Mw|6.20|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/11260808_0000_000|1126-08-08|45.700|26.600|150|AHEAD|EPICAv1.1|ONAL999||Mw|7.10|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/11431126_0000_000|1143-11-26|40.183|29.067||AHEAD|EPICAv1.1|GUICO005||Mw|6.07|EPICAv1.1|Bursa|earthquake
+quakeml:eu.ahead/event/11620000_0000_000|1162------|41.012|28.976||AHEAD|EPICAv1.1|GUICO005|||||Istanbul|earthquake
+quakeml:eu.ahead/event/11960213_0700_000|1196-02-13T07:--:--|45.700|26.600|150|AHEAD|EPICAv1.1|ONAL999||Mw|7.50|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/11970000_0000_001|1197------|41.012|28.976||AHEAD|EPICAv1.1|GUICO005|||||Istanbul|earthquake
+quakeml:eu.ahead/event/12040000_0000_001|1204------|40.520|22.200||AHEAD|EPICAv1.1|GUICO005; PAPA003||Mw|6.55|EPICAv1.1|Veroia|earthquake
+quakeml:eu.ahead/event/12300510_0700_000|1230-05-10T07:--:--|45.700|26.600|150|AHEAD|EPICAv1.1|SHEB977; ONAL999||Mw|7.30|EPICAv1.1|[Vrancea deep]|earthquake
+quakeml:eu.ahead/event/12310311_0000_000|1231-03-11|40.783|28.800||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.81|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/12370916_0000_001|1237-09-16|41.012|28.976||AHEAD|EPICAv1.1|GUICO005|||||Istanbul|earthquake
+quakeml:eu.ahead/event/12460000_0000_001|1246------|35.400|23.300||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.00|EPICAv1.1|Chania|earthquake
+quakeml:eu.ahead/event/12500000_0000_001|1250------|38.377|22.384||AHEAD|EPICAv1.1|GUICO005||Mw|6.60|EPICAv1.1|Galaxidhion|earthquake
+quakeml:eu.ahead/event/12650811_0000_000|1265-08-11|40.630|27.630||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.07|EPICAv1.1|Proeconesos|earthquake
+quakeml:eu.ahead/event/12700300_0000_000|1270-03---|41.314|19.446||AHEAD|EPICAv1.1|GUICO005; SUKO975||Mw|6.74|EPICAv1.1|Durres|earthquake
+quakeml:eu.ahead/event/12780225_0000_000|1278-02-25|39.624|19.920||AHEAD|EPICAv1.1|GUICO005||Mw|6.60|EPICAv1.1|Corfu|earthquake
+quakeml:eu.ahead/event/12800712_0000_000|1280-07-12|40.983|29.150||AHEAD|EPICAv1.1|GUICO005||Mw|5.18|EPICAv1.1|Mount Kayis TR|earthquake
+quakeml:eu.ahead/event/12960601_2000_000|1296-06-01T20:--:--|41.008|28.980||AHEAD|EPICAv1.1|GUICO005; PAPA003||Mw|6.02|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/12960613_1130_000|1296-06-13T11:30:--|41.012|28.976||AHEAD|EPICAv1.1|GUICO005||Mw|5.18|EPICAv1.1|Istanbul TR|earthquake
+quakeml:eu.ahead/event/12960717_2100_000|1296-07-17T21:--:--|39.089|27.432||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.91|EPICAv1.1|Bergama|earthquake
+quakeml:eu.ahead/event/13000000_0000_002|1300------|37.900|22.900||AHEAD|EPICAv1.1|PAPA003||Mw|6.00|EPICAv1.1|Corinthos|earthquake
+quakeml:eu.ahead/event/13030808_0330_000|1303-08-08T03:30:--|35.717|25.797||AHEAD|EPICAv1.1|GUICO005; PAPA003||Mw|8.26|EPICAv1.1|Crete|earthquake
+quakeml:eu.ahead/event/13050000_0000_000|1305------|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981|||||Istanbul|earthquake
+quakeml:eu.ahead/event/13150929_0000_000|1315-09-29|41.012|28.976||AHEAD|EPICAv1.1|GUICO005|||||Istanbul|earthquake
+quakeml:eu.ahead/event/13210000_0000_001|1321------|38.319|23.317||AHEAD|EPICAv1.1|GUICO005; PAPA003||Mw|6.53|EPICAv1.1|Thebes|earthquake
+quakeml:eu.ahead/event/13230000_0000_002|1323------|41.012|28.976||AHEAD|EPICAv1.1|UNITH003; SOYAL981||Mw|6.24|EPICAv1.1|Constantinople|earthquake
+quakeml:eu.ahead/event/13270000_0000_000|1327------|45.700|26.600|150|AHEAD|EPICAv1.1|ONAL999||Mw|7.30|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/13270512_0000_000|1327-05-12|40.120|28.220||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.65|EPICAv1.1|Lopadio|earthquake
+quakeml:eu.ahead/event/13320117_1845_000|1332-01-17T18:45:--|41.008|28.980||AHEAD|EPICAv1.1|GUICO005; PAPA003||Mw|5.32|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/13431018_0000_000|1343-10-18|40.904|28.165||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.62|EPICAv1.1|Constantinople|earthquake
+quakeml:eu.ahead/event/13431018_1615_000|1343-10-18T16:15:--|41.050|29.667||AHEAD|EPICAv1.1|GUICO005|||||Beylerbeyi|earthquake
+quakeml:eu.ahead/event/13441106_0800_000|1344-11-06T08:--:--|40.801|27.580||AHEAD|EPICAv1.1|GUICO005; SOYAL981||Mw|5.65|EPICAv1.1|Sea of Marmara|earthquake
+quakeml:eu.ahead/event/13540301_1700_000|1354-03-01T17:--:--|40.525|26.846||AHEAD|EPICAv1.1|GUICO005; PAPA003||Mw|7.06|EPICAv1.1|Sea of Marmara|earthquake
+quakeml:eu.ahead/event/13660430_0000_000|1366-04-30|36.430|28.230||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.75|EPICAv1.1|Rhodos|earthquake
+quakeml:eu.ahead/event/13660601_0000_000|1366-06-01|40.000|24.600||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.60|EPICAv1.1|Athos|earthquake
+quakeml:eu.ahead/event/13800000_0000_000|1380------|41.119|20.091||AHEAD|EPICAv1.1|UNITH003; SUKO975||Mw|6.07|EPICAv1.1|Elbasan|earthquake
+quakeml:eu.ahead/event/13840806_0000_000|1384-08-06|39.100|26.550||AHEAD|EPICAv1.1|GUICO005; PAPA003||Mw|6.65|EPICAv1.1|Mytilene|earthquake
+quakeml:eu.ahead/event/13890320_1230_000|1389-03-20T12:30:--|38.258|26.538||AHEAD|EPICAv1.1|GUICO005; PAPA003||Mw|6.63|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/13951000_0000_000|1395-10---|40.708|22.487||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.23|EPICAv1.1|Edessa|earthquake
+quakeml:eu.ahead/event/13951130_0000_000|1395-11-30|40.636|22.944||AHEAD|EPICAv1.1|GUICO005|||||Thessaloniki|earthquake
+quakeml:eu.ahead/event/13960000_0000_000|1396------|38.367|26.133||AHEAD|EPICAv1.1|TAXE003||Mw|5.89|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/13970428_0000_000|1397-04-28|40.200|24.300||AHEAD|EPICAv1.1|GUICO005||Mw|5.36|EPICAv1.1|Mt. Athos|earthquake
+quakeml:eu.ahead/event/13970429_0000_000|1397-04-29|40.200|24.300||AHEAD|EPICAv1.1|GUICO005||Mw|5.36|EPICAv1.1|Mt. Athos|earthquake
+quakeml:eu.ahead/event/13970617_0000_000|1397-06-17|40.200|24.300||AHEAD|EPICAv1.1|GUICO005||Mw|5.36|EPICAv1.1|Mt. Athos|earthquake
+quakeml:eu.ahead/event/14000100_0000_000|1400-01---|40.183|29.067||AHEAD|EPICAv1.1|GUICO005||Mw|6.42|EPICAv1.1|Bursa|earthquake
+quakeml:eu.ahead/event/14020600_0000_000|1402-06---|38.168|22.272||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.67|EPICAv1.1|Xylokastro|earthquake
+quakeml:eu.ahead/event/14020728_0000_000|1402-07-28|40.800|29.000||AHEAD|EPICAv1.1|UNITH003; PAPA003|||||Istanbul|earthquake
+quakeml:eu.ahead/event/14170820_0000_000|1417-08-20|38.400|23.800||AHEAD|EPICAv1.1|GUICO005; PAPA003||Mw|6.40|EPICAv1.1|Euboea island|earthquake
+quakeml:eu.ahead/event/14190315_0000_000|1419-03-15|40.183|29.067||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.65|EPICAv1.1|Bursa|earthquake
+quakeml:eu.ahead/event/14190525_0000_000|1419-05-25|40.600|29.100||AHEAD|EPICAv1.1|UNITH003; PAPA003|||||Istanbul|earthquake
+quakeml:eu.ahead/event/14200700_0000_000|1420-07---|40.636|22.944||AHEAD|EPICAv1.1|GUICO005; PAPA003||Mw|6.45|EPICAv1.1|Thessaloniki|earthquake
+quakeml:eu.ahead/event/14210121_0000_000|1421-01-21|37.600|23.000||AHEAD|EPICAv1.1|GUICO005; PAPA003|||||Artokosta|earthquake
+quakeml:eu.ahead/event/14210918_0000_000|1421-09-18|38.420|23.820||AHEAD|EPICAv1.1|GUICO005|||||Euboea island|earthquake
+quakeml:eu.ahead/event/14220413_0010_000|1422-04-13T00:10:--|36.993|21.958||AHEAD|EPICAv1.1|GUICO005||Mw|6.42|EPICAv1.1|W. Peloponnese|earthquake
+quakeml:eu.ahead/event/14280500_0000_000|1428-05---|36.809|21.832||AHEAD|EPICAv1.1|GUICO005||Mw|6.42|EPICAv1.1|Koroni|earthquake
+quakeml:eu.ahead/event/14300326_0000_000|1430-03-26|40.636|22.944||AHEAD|EPICAv1.1|GUICO005; PAPA003||Mw|5.52|EPICAv1.1|Thessaloniki|earthquake
+quakeml:eu.ahead/event/14370904_0000_000|1437-09-04|40.619|27.665||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.72|EPICAv1.1|Chersonisos|earthquake
+quakeml:eu.ahead/event/14430000_0000_000|1443------|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981|||||Istanbul|earthquake
+quakeml:eu.ahead/event/14440825_0000_000|1444-08-25|41.923|19.201||AHEAD|EPICAv1.1|GUICO005; SUKO975||Mw|5.78|EPICAv1.1|Ulcinj|earthquake
+quakeml:eu.ahead/event/14461010_0400_000|1446-10-10T04:--:--|45.700|26.600|150|AHEAD|EPICAv1.1|ONAL999||Mw|7.50|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/14560512_0000_000|1456-05-12|39.900|24.400||AHEAD|EPICAv1.1|UNITH003; PAPA003|||||Athos|earthquake
+quakeml:eu.ahead/event/14570000_0000_000|1457------|37.348|23.466||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.66|EPICAv1.1|Hydra|earthquake
+quakeml:eu.ahead/event/14620000_0000_001|1462------|38.395|21.833||AHEAD|EPICAv1.1|GUICO005||Mw|6.42|EPICAv1.1|Nafpactos|earthquake
+quakeml:eu.ahead/event/14620000_0000_000|1462------|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981|||||Istanbul|earthquake
+quakeml:eu.ahead/event/14630000_0000_000|1463------|36.576|25.350||AHEAD|EPICAv1.1|GUICO005||Mw|5.36|EPICAv1.1|Ios Island|earthquake
+quakeml:eu.ahead/event/14690000_0000_001|1469------|38.179|20.487||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.62|EPICAv1.1|Cephalonia|earthquake
+quakeml:eu.ahead/event/14710829_0800_000|1471-08-29T10:--:--|45.700|26.600|110|AHEAD|EPICAv1.1|ONAL999||Mw|7.50|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/14720000_0000_001|1472------|39.959|25.334||AHEAD|EPICAv1.1|GUICO005; PAPA003||Mw|6.43|EPICAv1.1|Palaeokastron|earthquake
+quakeml:eu.ahead/event/14810503_0630_000|1481-05-03T06:30:--|36.200|29.000||AHEAD|EPICAv1.1|GUICO005; PAPA003|||||Rhodos|earthquake
+quakeml:eu.ahead/event/14811003_0000_000|1481-10-03|36.430|28.230||AHEAD|EPICAv1.1|GUICO005; SOYAL981||Mw|5.42|EPICAv1.1|Rhodes|earthquake
+quakeml:eu.ahead/event/14811218_0300_000|1481-12-18T03:--:--|36.430|28.230||AHEAD|EPICAv1.1|GUICO005||Mw|5.36|EPICAv1.1|Rhodes|earthquake
+quakeml:eu.ahead/event/14811218_0515_000|1481-12-18T05:15:--|36.430|28.230||AHEAD|EPICAv1.1|GUICO005||Mw|6.42|EPICAv1.1|Rhodos|earthquake
+quakeml:eu.ahead/event/14890000_0000_000|1489------|41.008|28.980||AHEAD|EPICAv1.1|GUICO005; SOYAL981||Mw|5.64|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/14931018_1430_000|1493-10-18T14:30:--|36.654|27.212||AHEAD|EPICAv1.1|GUICO005; PAPA003||Mw|6.94|EPICAv1.1|Kos|earthquake
+quakeml:eu.ahead/event/14940701_1010_000|1494-07-01T10:10:--|35.500|23.300||AHEAD|EPICAv1.1|GUICO005; PAPA003||Mw|7.50|EPICAv1.1|Crete|earthquake
+quakeml:eu.ahead/event/14940701_2110_000|1494-07-01T21:10:--|35.350|25.120||AHEAD|EPICAv1.1|GUICO005; SOYAL981||Mw|5.94|EPICAv1.1|Iraklion|earthquake
+quakeml:eu.ahead/event/14950105_0000_000|1495-01-05|37.000|27.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Kalimnos, Leros|earthquake
+quakeml:eu.ahead/event/15080529_0000_000|1508-05-29|35.020|25.720||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.13|EPICAv1.1|Hierapetra|earthquake
+quakeml:eu.ahead/event/15090910_0000_000|1509-09-10|41.022|28.786||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.15|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/15091116_0000_000|1509-11-16|41.700|26.600|20|AHEAD|EPICAv1.1|GRAL978||Mw|6.42|EPICAv1.1|93 BALK.REG.|earthquake
+quakeml:eu.ahead/event/15110526_0000_000|1511-05-26|40.200|25.200||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.80|EPICAv1.1|Athos|earthquake
+quakeml:eu.ahead/event/15130328_0000_000|1513-03-28|36.430|28.230||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.21|EPICAv1.1|Rhodos|earthquake
+quakeml:eu.ahead/event/15130416_0000_000|1513-04-16|37.600|20.800||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.50|EPICAv1.1|Zakynthos|earthquake
+quakeml:eu.ahead/event/15140000_0000_001|1514------|39.600|21.483||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.18|EPICAv1.1|Pindos|earthquake
+quakeml:eu.ahead/event/15161124_1200_000|1516-11-24T12:--:--|45.700|26.600|150|AHEAD|EPICAv1.1|ONAL999||Mw|7.50|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/15170206_0000_000|1517-02-06|46.000|25.200|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/15210000_0000_000|1521------|44.790|20.450||AHEAD|EPICAv1.1|ZIAL988||Mw|5.11|EPICAv1.1|Nándorfehérvár|earthquake
+quakeml:eu.ahead/event/15210816_0000_000|1521-08-16|37.600|20.800||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.30|EPICAv1.1|Zakynthos|earthquake
+quakeml:eu.ahead/event/15230609_0000_000|1523-06-09|45.600|25.800||AHEAD|EPICAv1.1|SHELE998||Mw|6.10|EPICAv1.1|[Brasov]|earthquake
+quakeml:eu.ahead/event/15231119_0000_000|1523-11-19|46.059|24.431||AHEAD|EPICAv1.1|RATO996; ONAL999||Mw|5.52|EPICAv1.1|Transylvania|earthquake
+quakeml:eu.ahead/event/15280000_0000_000|1528------|39.100|26.550||AHEAD|EPICAv1.1|TAXE003||Mw|6.95|EPICAv1.1|Mytilene|earthquake
+quakeml:eu.ahead/event/15310000_0000_000|1531------|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|BRASSO|earthquake
+quakeml:eu.ahead/event/15320000_0000_000|1532------|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/15340000_0000_000|1534------|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|BRASSO|earthquake
+quakeml:eu.ahead/event/15440424_0000_000|1544-04-24|39.500|21.600||AHEAD|EPICAv1.1|UNITH003; PAPA003|||||Pyli|earthquake
+quakeml:eu.ahead/event/15450324_0000_000|1545-03-24|38.885|22.327||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.52|EPICAv1.1|Lamia|earthquake
+quakeml:eu.ahead/event/15450709_0830_000|1545-07-09T08:30:--|45.600|25.600||AHEAD|EPICAv1.1|SHELE998||Mw|6.10|EPICAv1.1|[Brasov]|earthquake
+quakeml:eu.ahead/event/15460000_0000_000|1546------|38.230|26.030||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|5.99|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/15501026_0100_000|1550-10-26T01:--:--|45.700|24.200||AHEAD|EPICAv1.1|SHELE998||Mw|5.11|EPICAv1.1|[Central Romania]|earthquake
+quakeml:eu.ahead/event/15520821_0400_000|1552-08-21T04:--:--|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|Brassó|earthquake
+quakeml:eu.ahead/event/15540707_0000_000|1554-07-07|37.782|20.896||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.13|EPICAv1.1|Zakynthos|earthquake
+quakeml:eu.ahead/event/15540821_0000_000|1554-08-21|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|BRASSO|earthquake
+quakeml:eu.ahead/event/15550000_0000_000|1555------|42.000|21.500|10|AHEAD|EPICAv1.1|SHELE998||Mw|6.42|EPICAv1.1|Macedonia|earthquake
+quakeml:eu.ahead/event/15560510_0000_000|1556-05-10|40.334|27.849||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.59|EPICAv1.1|Edincik|earthquake
+quakeml:eu.ahead/event/15570430_0000_000|1557-04-30|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981|||||Istanbul|earthquake
+quakeml:eu.ahead/event/15571200_0000_000|1557-12---|42.700|23.300|10|AHEAD|EPICAv1.1|GRAL978||Mw|6.07|EPICAv1.1|82 Balk.reg.|earthquake
+quakeml:eu.ahead/event/15581120_0000_000|1558-11-20|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|BRASSO|earthquake
+quakeml:eu.ahead/event/15590505_0800_000|1559-05-05T08:--:--|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|BRASSO|earthquake
+quakeml:eu.ahead/event/15630613_0000_000|1563-06-13T12:--:--|42.534|18.442||AHEAD|EPICAv1.1|ALBRO018; HERA995||Mw|5.35|EPICAv1.1|Cattaro and Ragusa|earthquake
+quakeml:eu.ahead/event/15640812_0000_000|1564-08-12|39.900|24.700||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.40|EPICAv1.1|Athos|earthquake
+quakeml:eu.ahead/event/15650000_0000_000|1565------|38.367|26.133||AHEAD|EPICAv1.1|TAXE003||Mw|5.71|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/15660711_0000_000|1566-07-11|39.130|21.650||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.15|EPICAv1.1|Agrafa|earthquake
+quakeml:eu.ahead/event/15690817_0000_000|1569-08-17T05:--:--|45.400|24.500|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|5.77|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/15691214_0000_000|1569-12-14|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/15710305_0000_000|1571-03-05|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/15710510_0000_000|1571-05-10|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|4.46|EPICAv1.1|Brassó|earthquake
+quakeml:eu.ahead/event/15710514_0900_000|1571-05-14T09:--:--|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|BRASSO|earthquake
+quakeml:eu.ahead/event/15710519_1800_000|1571-05-19T18:--:--|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|5.11|EPICAv1.1|Brassó|earthquake
+quakeml:eu.ahead/event/15720412_0000_000|1572-04-12|39.900|24.600||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.40|EPICAv1.1|Athos|earthquake
+quakeml:eu.ahead/event/15720711_0400_000|1572-07-11T04:--:--|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|BRASSO|earthquake
+quakeml:eu.ahead/event/15721112_0000_000|1572-11-12|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|BRASSO|earthquake
+quakeml:eu.ahead/event/15721112_0400_000|1572-11-12T04:--:--|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|BRASSO|earthquake
+quakeml:eu.ahead/event/15750103_2300_000|1575-01-03T23:--:--|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|BRASSO|earthquake
+quakeml:eu.ahead/event/15770000_0000_000|1577------|38.834|20.708||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.23|EPICAv1.1|Leukada|earthquake
+quakeml:eu.ahead/event/15770921_0000_000|1577-09-21|39.650|27.883||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.28|EPICAv1.1|Balikesir|earthquake
+quakeml:eu.ahead/event/15780401_0000_000|1578-04-01|45.700|26.600||AHEAD|EPICAv1.1|ONAL999||||||earthquake
+quakeml:eu.ahead/event/15800000_0000_000|1580------|38.471|22.329||AHEAD|EPICAv1.1|KOUAL998; PAPA003||Mw|5.99|EPICAv1.1|Mynia|earthquake
+quakeml:eu.ahead/event/15830808_0800_000|1583-08-08T08:--:--|45.720|25.770||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|NAGYDISZNOD|earthquake
+quakeml:eu.ahead/event/15850628_0200_000|1585-06-28T02:--:--|39.786|24.372||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.06|EPICAv1.1|Athos|earthquake
+quakeml:eu.ahead/event/15890107_0000_000|1589-01-07|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|BRASSO|earthquake
+quakeml:eu.ahead/event/15900428_1100_000|1590-04-28T11:--:--|46.000|26.200||AHEAD|EPICAv1.1|SHELE998||Mw|3.48|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/15900810_1900_000|1590-08-10T19:--:--|45.872|24.704||AHEAD|EPICAv1.1|SHEB977; ONAL999||Mw|5.70|EPICAv1.1|Carpathians|earthquake
+quakeml:eu.ahead/event/15900922_0000_000|1590-09-22|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988|||||Brassó|earthquake
+quakeml:eu.ahead/event/15901122_0500_000|1590-11-22T05:--:--|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|4.46|EPICAv1.1|Brassó|earthquake
+quakeml:eu.ahead/event/15910608_0000_000|1591-06-08|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|BRASSO|earthquake
+quakeml:eu.ahead/event/15920000_0000_000|1592------|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/15920500_0000_000|1592-05---|37.700|20.800||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.60|EPICAv1.1|Zakynthos|earthquake
+quakeml:eu.ahead/event/15950421_1000_000|1595-04-21T10:--:--|45.700|26.600|150|AHEAD|EPICAv1.1|ONAL999||Mw|7.10|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/15950922_0000_000|1595-09-22|38.595|27.794||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|5.83|EPICAv1.1|Manisa|earthquake
+quakeml:eu.ahead/event/15951126_0000_000|1595-11-26|35.300|25.200||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.40|EPICAv1.1|Crete|earthquake
+quakeml:eu.ahead/event/15981122_0200_000|1598-11-22T02:--:--|45.700|26.600|120|AHEAD|EPICAv1.1|ONAL999||Mw|6.50|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/15990523_0300_000|1599-05-23T03:--:--|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|Brassó|earthquake
+quakeml:eu.ahead/event/15991211_0000_000|1599-12-11|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|5.11|EPICAv1.1|Brassó|earthquake
+quakeml:eu.ahead/event/16010426_0000_000|1601-04-26|40.474|19.490||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.26|EPICAv1.1|Vlore|earthquake
+quakeml:eu.ahead/event/16040503_0200_000|1604-05-03T02:--:--|45.700|26.600|130|AHEAD|EPICAv1.1|ONAL999||Mw|6.80|EPICAv1.1|[Vrancea]|earthquake
+quakeml:eu.ahead/event/16050113_0300_000|1605-01-13T03:--:--|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|BRASSO|earthquake
+quakeml:eu.ahead/event/16051124_0000_000|1605-12-24T15:30:--|45.500|25.100||AHEAD|EPICAv1.1|SHELE998||Mw|6.10|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/16060113_0100_000|1606-01-13T01:30:--|45.500|25.200||AHEAD|EPICAv1.1|SHELE998||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/16070122_0000_000|1607-01-22|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|BRASSO|earthquake
+quakeml:eu.ahead/event/16080725_0000_000|1608-07-25|42.430|18.667||AHEAD|EPICAv1.1|ALBRO018; HERA995||Mw|5.41|EPICAv1.1|Cattaro|earthquake
+quakeml:eu.ahead/event/16080915_1100_000|1608-09-15T11:30:--|42.440|18.655||AHEAD|EPICAv1.1|ALBRO018; HERA995||Mw|5.35|EPICAv1.1|Cattaro|earthquake
+quakeml:eu.ahead/event/16090400_0000_000|1609-04---|36.200|29.000||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.20|EPICAv1.1|Rhodos|earthquake
+quakeml:eu.ahead/event/16110000_0000_000|1611------|38.614|27.426||AHEAD|EPICAv1.1|TAXE003||Mw|5.71|EPICAv1.1|Manisa|earthquake
+quakeml:eu.ahead/event/16120526_0700_000|1612-05-26T07:--:--|38.834|20.708||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.31|EPICAv1.1|Leukada|earthquake
+quakeml:eu.ahead/event/16121108_0000_000|1612-11-08|35.000|23.800||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.20|EPICAv1.1|Heraklio|earthquake
+quakeml:eu.ahead/event/16131012_0000_000|1613-10-12|38.834|20.708||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.28|EPICAv1.1|Leukada|earthquake
+quakeml:eu.ahead/event/16160000_0000_001|1616------|36.500|28.500||AHEAD|EPICAv1.1|UNITH003; PAPA003|||||Rhodos|earthquake
+quakeml:eu.ahead/event/16170000_0000_000|1617------|41.500|19.700||AHEAD|EPICAv1.1|SUKO975||Mw|6.24|EPICAv1.1|Krujë|earthquake
+quakeml:eu.ahead/event/16170914_0600_000|1617-09-14T06:--:--|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|BRASSO|earthquake
+quakeml:eu.ahead/event/16180000_0000_000|1618------|42.697|23.322||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.23|EPICAv1.1|Sofia|earthquake
+quakeml:eu.ahead/event/16201008_0000_000|1620-10-08|45.780|24.150||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|NAGYSZEBEN|earthquake
+quakeml:eu.ahead/event/16201109_0000_000|1620-11-09|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|BRASSO|earthquake
+quakeml:eu.ahead/event/16210306_0000_000|1621-03-06|39.500|21.900||AHEAD|EPICAv1.1|UNITH003; PAPA003|||||Meteora|earthquake
+quakeml:eu.ahead/event/16220505_0000_000|1622-05-05|37.700|20.600||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.00|EPICAv1.1|Zakynthos|earthquake
+quakeml:eu.ahead/event/16250518_0000_000|1625-05-18|38.614|27.426||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.03|EPICAv1.1|Manisa|earthquake
+quakeml:eu.ahead/event/16250628_0000_000|1625-06-28|38.827|20.669||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.47|EPICAv1.1|Leukada|earthquake
+quakeml:eu.ahead/event/16280404_0200_000|1628-04-04T02:--:--|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|BRASSO|earthquake
+quakeml:eu.ahead/event/16300309_0900_000|1630-03-09T09:--:--|35.000|23.700||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.30|EPICAv1.1|Crete|earthquake
+quakeml:eu.ahead/event/16300702_0000_000|1630-07-02|38.809|20.704||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.49|EPICAv1.1|Katouna|earthquake
+quakeml:eu.ahead/event/16330730_0000_000|1633-07-30|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/16331105_0000_000|1633-11-05|37.782|20.896||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.57|EPICAv1.1|Zakynthos|earthquake
+quakeml:eu.ahead/event/16350000_0000_000|1635------|36.300|28.000||AHEAD|EPICAv1.1|SOYAL981|||||Rhodos|earthquake
+quakeml:eu.ahead/event/16360227_2200_000|1636-02-27T22:--:--|39.233|26.207||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|5.83|EPICAv1.1|Mytilene|earthquake
+quakeml:eu.ahead/event/16360930_0000_001|1636-09-30|37.928|20.885||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.62|EPICAv1.1|Markopoulo|earthquake
+quakeml:eu.ahead/event/16370201_0100_000|1637-02-01T01:--:--|45.700|26.600|130|AHEAD|EPICAv1.1|ONAL999||Mw|7.10|EPICAv1.1|[Vrancea]|earthquake
+quakeml:eu.ahead/event/16380716_0000_000|1638-07-16|38.179|20.487||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.28|EPICAv1.1|Cephalonia|earthquake
+quakeml:eu.ahead/event/16380805_0000_000|1638-08-05|46.070|23.580||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|GYULAFEHERVAR|earthquake
+quakeml:eu.ahead/event/16390000_0000_000|1639------|38.400|27.200||AHEAD|EPICAv1.1|SOYAL981|||||Izmir|earthquake
+quakeml:eu.ahead/event/16390409_0100_000|1639-04-09T01:--:--|45.400|24.200|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/16410500_0000_001|1641-05---|42.281|22.688||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.36|EPICAv1.1|Kjustendil|earthquake
+quakeml:eu.ahead/event/16410500_0000_000|1641-05---|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/16420530_0000_000|1642-05-30|36.796|21.957||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.38|EPICAv1.1|Koroni|earthquake
+quakeml:eu.ahead/event/16420819_0000_000|1642-08-19|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|6.22|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/16440000_0000_000|1644------|38.400|27.200||AHEAD|EPICAv1.1|SOYAL981|||||Izmir|earthquake
+quakeml:eu.ahead/event/16460000_0000_000|1646------|37.913|28.322||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.33|EPICAv1.1|Nazilli|earthquake
+quakeml:eu.ahead/event/16460115_0000_000|1646-01-15|35.367|24.483||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.65|EPICAv1.1|Rethymno|earthquake
+quakeml:eu.ahead/event/16460400_0000_000|1646-04---|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981|||||Istanbul|earthquake
+quakeml:eu.ahead/event/16480621_0000_000|1648-06-21|41.008|28.980||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.11|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/16500419_0000_000|1650-04-19|45.700|26.600|100|AHEAD|EPICAv1.1|ONAL999||Mw|6.50|EPICAv1.1|[Vrancea]|earthquake
+quakeml:eu.ahead/event/16501009_0000_000|1650-10-09|36.418|25.432||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.05|EPICAv1.1|Thera|earthquake
+quakeml:eu.ahead/event/16510226_0000_000|1651-02-26|39.624|19.920||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.92|EPICAv1.1|Corfu|earthquake
+quakeml:eu.ahead/event/16510608_0000_000|1651-06-08|37.768|29.176||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.49|EPICAv1.1|Laodicea|earthquake
+quakeml:eu.ahead/event/16530222_0000_000|1653-02-22|37.882|28.170||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.73|EPICAv1.1|Aydin|earthquake
+quakeml:eu.ahead/event/16540520_0000_000|1654-05-20|38.416|27.137||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.15|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/16560124_0000_000|1656-01-24|40.800|28.700||AHEAD|EPICAv1.1|UNITH003; PAPA003|||||Istanbul|earthquake
+quakeml:eu.ahead/event/16580824_0000_000|1658-08-24|38.200|20.420||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.70|EPICAv1.1|Lixouri|earthquake
+quakeml:eu.ahead/event/16590217_0000_000|1659-02-17|40.713|27.256||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.10|EPICAv1.1|Redestos|earthquake
+quakeml:eu.ahead/event/16600000_0000_002|1660------|36.200|28.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Rhdos|earthquake
+quakeml:eu.ahead/event/16600300_0000_000|1660-03---|38.377|22.384||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.28|EPICAv1.1|Galaxidhion|earthquake
+quakeml:eu.ahead/event/16610330_0000_000|1661-03-30|39.500|22.100||AHEAD|EPICAv1.1|UNITH003; PAPA003|||||Meteora|earthquake
+quakeml:eu.ahead/event/16611212_1600_000|1661-12-12T16:--:--|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|BRASSO|earthquake
+quakeml:eu.ahead/event/16620211_0000_000|1662-02-11|42.700|20.300||AHEAD|EPICAv1.1|SUKO975||Mw|5.57|EPICAv1.1|[Kosovo]|earthquake
+quakeml:eu.ahead/event/16620316_0000_000|1662-03-16|37.782|20.896||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.26|EPICAv1.1|Zakynthos|earthquake
+quakeml:eu.ahead/event/16640602_0000_000|1664-06-02|38.416|27.137||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|5.83|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/16650100_0000_000|1665-01---|35.900|25.000||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.80|EPICAv1.1|Heraklio|earthquake
+quakeml:eu.ahead/event/16650119_0000_000|1665-01-19|44.700|22.470||AHEAD|EPICAv1.1|ZIAL988|||||Orșova area|earthquake
+quakeml:eu.ahead/event/16651030_0000_000|1665-10-30|39.450|21.617||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.65|EPICAv1.1|Pyli|earthquake
+quakeml:eu.ahead/event/16660200_0000_000|1666-02---|45.700|26.600|150|AHEAD|EPICAv1.1|ONAL999||Mw|6.10|EPICAv1.1|[Vrancea]|earthquake
+quakeml:eu.ahead/event/16671100_0000_000|1667-11---|38.416|27.137||AHEAD|EPICAv1.1|TAXE003; SOYAL981||Mw|5.64|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/16680703_0000_000|1668-07-03|40.700|31.600||AHEAD|EPICAv1.1|SOYAL981||Mw|6.22|EPICAv1.1|Bolu, Kastamonu|earthquake
+quakeml:eu.ahead/event/16680800_0000_000|1668-08---|39.700|22.400||AHEAD|EPICAv1.1|UNITH003; PAPA003|||||Larissa|earthquake
+quakeml:eu.ahead/event/16691026_0000_000|1669-10-26|40.200|25.300||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.80|EPICAv1.1|North Aegean|earthquake
+quakeml:eu.ahead/event/16720000_0000_000|1672------|36.500|25.500||AHEAD|EPICAv1.1|SOYAL981|||||Santorini and Kos|earthquake
+quakeml:eu.ahead/event/16720214_0000_000|1672-02-14|39.818|25.717||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|7.05|EPICAv1.1|Bozcaada|earthquake
+quakeml:eu.ahead/event/16720525_0000_000|1672-05-25|40.700|29.900||AHEAD|EPICAv1.1|SOYAL981|||||Izmit, Istanbul|earthquake
+quakeml:eu.ahead/event/16730507_0000_000|1673-05-07|35.900|25.400||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.80|EPICAv1.1|Heraklio|earthquake
+quakeml:eu.ahead/event/16740104_0000_000|1674-01-04|38.367|26.133||AHEAD|EPICAv1.1|TAXE003||Mw|5.36|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/16740116_0000_000|1674-01-16|39.624|19.920||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.31|EPICAv1.1|Lefkimi|earthquake
+quakeml:eu.ahead/event/16740124_0300_000|1674-01-24T03:--:--|38.367|26.133||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|5.97|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/16740125_0000_000|1674-01-25|39.720|21.630||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.65|EPICAv1.1|Meteora|earthquake
+quakeml:eu.ahead/event/16760423_0000_000|1676-04-23|37.600|20.700||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.50|EPICAv1.1|Zakynthos|earthquake
+quakeml:eu.ahead/event/16761129_1800_000|1676-11-29T18:--:--|38.416|27.137||AHEAD|EPICAv1.1|TAXE003||Mw|5.18|EPICAv1.1|Izmir (W. TURKEY)|earthquake
+quakeml:eu.ahead/event/16761129_2200_000|1676-11-29T22:--:--|38.416|27.137||AHEAD|EPICAv1.1|TAXE003||Mw|5.18|EPICAv1.1|Izmir (W. TURKEY)|earthquake
+quakeml:eu.ahead/event/16770000_0000_000|1677------|40.558|23.040||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.10|EPICAv1.1|Vasilika|earthquake
+quakeml:eu.ahead/event/16780613_0200_000|1678-06-13T02:--:--|38.416|27.137||AHEAD|EPICAv1.1|TAXE003||Mw|5.18|EPICAv1.1|Izmir (W. TURKEY)|earthquake
+quakeml:eu.ahead/event/16780613_0600_000|1678-06-13T06:--:--|38.416|27.137||AHEAD|EPICAv1.1|TAXE003||Mw|5.18|EPICAv1.1|Izmir (W. TURKEY)|earthquake
+quakeml:eu.ahead/event/16790715_0000_000|1679-07-15|38.416|27.137||AHEAD|EPICAv1.1|TAXE003||Mw|5.18|EPICAv1.1|Izmir (W. TURKEY)|earthquake
+quakeml:eu.ahead/event/16800214_0000_000|1680-02-14|38.373|27.102||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.10|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/16810110_0000_000|1681-01-10|35.400|23.500||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.00|EPICAv1.1|Heraklio|earthquake
+quakeml:eu.ahead/event/16810818_0000_000|1681-08-19|45.700|26.600|150|AHEAD|EPICAv1.1|ONAL999||Mw|7.10|EPICAv1.1|[Vrancea]|earthquake
+quakeml:eu.ahead/event/16811016_0000_000|1681-10-16|45.700|26.600|140|AHEAD|EPICAv1.1|ONAL999||Mw|5.40|EPICAv1.1|[Vrancea]|earthquake
+quakeml:eu.ahead/event/16811018_0000_000|1681-10-18|45.700|26.600|130|AHEAD|EPICAv1.1|ONAL999||Mw|5.40|EPICAv1.1|[Vrancea]|earthquake
+quakeml:eu.ahead/event/16811227_0430_000|1681-12-27T04:30:--|45.700|26.600|110|AHEAD|EPICAv1.1|ONAL999||Mw|5.90|EPICAv1.1|[Vrancea]|earthquake
+quakeml:eu.ahead/event/16840000_0000_000|1684------|38.367|26.133||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|5.39|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/16850909_0000_000|1685-09-09|38.400|27.150||AHEAD|EPICAv1.1|SOYAL981|||||Izmir|earthquake
+quakeml:eu.ahead/event/16871218_0000_000|1687-12-18|38.400|27.200||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/16880605_0000_000|1688-06-05|38.400|27.200||AHEAD|EPICAv1.1|SOYAL981|||||Izmir|earthquake
+quakeml:eu.ahead/event/16880710_1145_000|1688-07-10T11:45:--|38.369|27.132||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.82|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/16880910_0000_000|1688-09-10|39.650|27.883||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.61|EPICAv1.1|Balikesir|earthquake
+quakeml:eu.ahead/event/16890425_0000_000|1689-04-25|41.667|26.567||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.07|EPICAv1.1|Andrianoupoli|earthquake
+quakeml:eu.ahead/event/16900107_0000_000|1690-01-07|46.000|25.000||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|TRANSYLVANIA|earthquake
+quakeml:eu.ahead/event/16900113_0000_000|1690-01-13|38.416|27.137||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|5.88|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/16900711_0000_000|1690-07-11|41.022|28.786||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.13|EPICAv1.1|Istanbul?|earthquake
+quakeml:eu.ahead/event/16940305_0300_000|1694-03-05T03:--:--|38.392|26.635||AHEAD|EPICAv1.1|TAXE003||Mw|5.18|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/16940600_0000_000|1694-06---|38.467|23.600||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.23|EPICAv1.1|Chalkida|earthquake
+quakeml:eu.ahead/event/16950926_0000_000|1695-09-26|40.300|21.783||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.04|EPICAv1.1|Kozani|earthquake
+quakeml:eu.ahead/event/16960900_0000_000|1696-09---|37.600|20.600||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.50|EPICAv1.1|Zakynthos|earthquake
+quakeml:eu.ahead/event/16980000_0000_000|1698------|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.02|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/16980903_2200_000|1698-09-03T22:--:--|45.650|25.600||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|BRASSO|earthquake
+quakeml:eu.ahead/event/16990000_0000_000|1699------|41.923|19.201||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.41|EPICAv1.1|Ulcinj|earthquake
+quakeml:eu.ahead/event/17000000_0000_000|1700------|38.670|26.756||AHEAD|EPICAv1.1|TAXE003; SOYAL981||Mw|5.59|EPICAv1.1|Foca|earthquake
+quakeml:eu.ahead/event/17010405_0000_000|1701-04-05|40.296|20.019||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.55|EPICAv1.1|Tepeleni|earthquake
+quakeml:eu.ahead/event/17010612_0000_000|1701-06-12|45.700|26.600|150|AHEAD|EPICAv1.1|ONAL999||Mw|7.10|EPICAv1.1|[Vrancea]|earthquake
+quakeml:eu.ahead/event/17020225_0000_000|1702-02-25|37.783|29.083||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.84|EPICAv1.1|Denizli|earthquake
+quakeml:eu.ahead/event/17030200_0000_000|1703-02---|38.395|21.833||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.94|EPICAv1.1|Nafpactos|earthquake
+quakeml:eu.ahead/event/17040000_0000_000|1704------|42.800|24.000||AHEAD|EPICAv1.1|SHELE998|||||Bulgaria|earthquake
+quakeml:eu.ahead/event/17041122_0000_000|1704-11-22|38.825|20.673||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.38|EPICAv1.1|Leukada|earthquake
+quakeml:eu.ahead/event/17050903_0000_000|1705-09-03|38.225|23.667||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.99|EPICAv1.1|Athens|earthquake
+quakeml:eu.ahead/event/17070601_0000_000|1707-06-01|40.042|26.188||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.85|EPICAv1.1|Dardanelles|earthquake
+quakeml:eu.ahead/event/17070722_0000_000|1707-07-22|37.700|20.700||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.20|EPICAv1.1|Zakynthos|earthquake
+quakeml:eu.ahead/event/17070913_2134_000|1707-09-13T21:34:--|36.418|25.432||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.65|EPICAv1.1|Thera|earthquake
+quakeml:eu.ahead/event/17080000_0000_000|1708------|38.416|27.137||AHEAD|EPICAv1.1|TAXE003||Mw|5.18|EPICAv1.1|Izmir (W. TURKEY)|earthquake
+quakeml:eu.ahead/event/17090000_0000_001|1709------|38.917|20.883||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.18|EPICAv1.1|Vonitsa|earthquake
+quakeml:eu.ahead/event/17090000_0000_000|1709------|40.520|21.270||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.92|EPICAv1.1|Kastoria|earthquake
+quakeml:eu.ahead/event/17090703_0000_000|1709-07-03|38.670|26.756||AHEAD|EPICAv1.1|TAXE003||Mw|6.42|EPICAv1.1|Foca|earthquake
+quakeml:eu.ahead/event/17100529_0000_000|1710-05-29|37.700|20.700||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.40|EPICAv1.1|Zakynthos|earthquake
+quakeml:eu.ahead/event/17111011_0000_000|1711-10-11|45.700|26.600|120|AHEAD|EPICAv1.1|ONAL999||Mw|6.50|EPICAv1.1|[Vrancea]|earthquake
+quakeml:eu.ahead/event/17130100_0000_000|1713-01---|40.703|19.956||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.33|EPICAv1.1|Veratio|earthquake
+quakeml:eu.ahead/event/17130200_0000_000|1713-02---|40.930|24.420||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.28|EPICAv1.1|Kavala|earthquake
+quakeml:eu.ahead/event/17140807_0000_000|1714-08-07|38.395|21.833||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.26|EPICAv1.1|Nafpactos|earthquake
+quakeml:eu.ahead/event/17140908_0000_000|1714-09-08|38.179|20.487||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.28|EPICAv1.1|Cephalonia|earthquake
+quakeml:eu.ahead/event/17170000_0000_000|1717------|35.900|22.900||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.00|EPICAv1.1|Crete|earthquake
+quakeml:eu.ahead/event/17170701_0000_000|1717-07-01|38.416|27.137||AHEAD|EPICAv1.1|TAXE003; SOYAL981||Mw|5.39|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/17171119_0000_000|1717-11-19|37.785|29.157||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.47|EPICAv1.1|Denizli|earthquake
+quakeml:eu.ahead/event/17180000_0000_001|1718------|38.416|27.137||AHEAD|EPICAv1.1|TAXE003||Mw|4.65|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/17180505_0000_000|1718-05-05|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981|||||Istanbul|earthquake
+quakeml:eu.ahead/event/17190300_0000_000|1719-03---|38.500|27.000||AHEAD|EPICAv1.1|SOYAL981||Mw|6.22|EPICAv1.1|[Izmir]|earthquake
+quakeml:eu.ahead/event/17190525_0000_000|1719-05-25|40.733|29.777||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.75|EPICAv1.1|Izmit|earthquake
+quakeml:eu.ahead/event/17190723_0000_000|1719-07-23|40.733|26.067||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.96|EPICAv1.1|Enez|earthquake
+quakeml:eu.ahead/event/17200622_0000_000|1720-06-22|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/17220605_0000_000|1722-06-05|38.711|20.626||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.28|EPICAv1.1|Athani|earthquake
+quakeml:eu.ahead/event/17230209_0000_000|1723-02-09|38.500|20.500||AHEAD|EPICAv1.1|SHAL974||Mw|6.07|EPICAv1.1|[Kefallinia]|earthquake
+quakeml:eu.ahead/event/17230222_0200_000|1723-02-22T02:--:--|38.585|20.616||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.32|EPICAv1.1|Leukada|earthquake
+quakeml:eu.ahead/event/17230800_0000_001|1723-08---|38.416|27.137||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.28|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/17250000_0000_002|1725------|37.938|22.930||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.18|EPICAv1.1|Corinthos|earthquake
+quakeml:eu.ahead/event/17250000_0000_000|1725------|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/17260000_0000_000|1726------|38.467|23.600||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.92|EPICAv1.1|Chalkida|earthquake
+quakeml:eu.ahead/event/17280925_0000_000|1728-09-25|45.880|25.800||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|SEPSISZENTGYORGY|earthquake
+quakeml:eu.ahead/event/17290000_0000_000|1729------|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/17290709_0200_000|1729-07-09T02:--:--|37.851|20.808||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.28|EPICAv1.1|Zakynthos|earthquake
+quakeml:eu.ahead/event/17300000_0000_000|1730-04-06T04:--:--|45.700|26.600|100|AHEAD|EPICAv1.1|ONAL999||Mw|6.10|EPICAv1.1|[Vrancea]|earthquake
+quakeml:eu.ahead/event/17300610_0000_000|1730-06-10|40.666|26.882||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.65|EPICAv1.1|Everse|earthquake
+quakeml:eu.ahead/event/17310000_0000_002|1731------|39.633|22.417||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.92|EPICAv1.1|Larissa|earthquake
+quakeml:eu.ahead/event/17321100_0000_000|1732-11---|39.624|19.920||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.56|EPICAv1.1|Corfu|earthquake
+quakeml:eu.ahead/event/17331223_1500_000|1733-12-23T15:--:--|37.027|24.935||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.25|EPICAv1.1|Sifnos|earthquake
+quakeml:eu.ahead/event/17340610_0000_000|1734-06-10|45.700|26.600||AHEAD|EPICAv1.1|ONAL999|||||[Vrancea]|earthquake
+quakeml:eu.ahead/event/17350000_0000_002|1735------|36.700|24.370||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.31|EPICAv1.1|Milos|earthquake
+quakeml:eu.ahead/event/17350901_0000_000|1735-09-01|39.677|22.024||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.88|EPICAv1.1|Meteora|earthquake
+quakeml:eu.ahead/event/17370000_0000_001|1737------|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|6.22|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/17370306_1730_000|1737-03-06T17:30:--|40.224|26.966||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|7.37|EPICAv1.1|Ezine|earthquake
+quakeml:eu.ahead/event/17380611_1000_000|1738-06-11T10:--:--|45.700|26.600|130|AHEAD|EPICAv1.1|SHEB977; ONAL999||Mw|7.70|EPICAv1.1|[Vrancea deep]|earthquake
+quakeml:eu.ahead/event/17381223_0530_000|1738-12-23T05:30:--|38.367|26.133||AHEAD|EPICAv1.1|TAXE003||Mw|5.18|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/17390204_0000_000|1739-02-04|44.000|21.300||AHEAD|EPICAv1.1|HERA995||Mw|6.42|EPICAv1.1|[Central Serbia]|earthquake
+quakeml:eu.ahead/event/17390404_0415_000|1739-04-04T04:15:--|38.577|26.891||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.79|EPICAv1.1|Foca|earthquake
+quakeml:eu.ahead/event/17391220_1524_000|1739-12-20T15:24:--|45.200|19.800||AHEAD|EPICAv1.1|HERA995||Mw|5.77|EPICAv1.1|[Serbia]|earthquake
+quakeml:eu.ahead/event/17400124_0000_001|1740-01-24|45.100|19.800||AHEAD|EPICAv1.1|HERA995||Mw|5.77|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/17400204_0000_000|1740-02-04|39.667|20.850||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.23|EPICAv1.1|Jannena|earthquake
+quakeml:eu.ahead/event/17400405_0000_000|1740-04-05T18:--:--|45.700|26.600|150|AHEAD|EPICAv1.1|ONAL999||Mw|7.30|EPICAv1.1|[Vrancea]|earthquake
+quakeml:eu.ahead/event/17401004_0000_000|1740-10-04|38.808|22.582||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.65|EPICAv1.1|Thermopyles|earthquake
+quakeml:eu.ahead/event/17401112_0000_000|1740-11-12|45.100|19.800||AHEAD|EPICAv1.1|HERA995||Mw|6.42|EPICAv1.1|[Serbia]|earthquake
+quakeml:eu.ahead/event/17410131_0115_000|1741-01-31T01:15:--|36.160|28.500||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.54|EPICAv1.1|Rhodos|earthquake
+quakeml:eu.ahead/event/17410623_0000_000|1741-06-23|38.200|20.420||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.28|EPICAv1.1|Lixouri|earthquake
+quakeml:eu.ahead/event/17420221_0000_000|1742-02-21|37.976|22.474||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.57|EPICAv1.1|Trikala|earthquake
+quakeml:eu.ahead/event/17420225_0000_000|1742-02-25|37.710|21.022||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.61|EPICAv1.1|Zakynthos|earthquake
+quakeml:eu.ahead/event/17430212_0000_000|1743-02-12|39.408|22.587||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.20|EPICAv1.1|Almyros|earthquake
+quakeml:eu.ahead/event/17430220_1630_000|1743-02-20|39.847|18.774||AHEAD|EPICAv1.1|GALNA008; CPTI15||Mw|6.75|EPICAv1.1|Salento|earthquake
+quakeml:eu.ahead/event/17440115_0830_000|1744-01-15T08:30:--|46.020|26.070||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|TORJA|earthquake
+quakeml:eu.ahead/event/17461207_0100_000|1746-12-07T01:--:--|45.500|24.600|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|5.77|EPICAv1.1|[Romania]|earthquake
+quakeml:eu.ahead/event/17480525_1500_000|1748-05-14T15:30:--|38.250|22.083||AHEAD|EPICAv1.1|ALBAL017; PAPA003||Mw|6.07|EPICAv1.1|Aigio|earthquake
+quakeml:eu.ahead/event/17500607_0000_000|1750-06-07|36.149|22.988||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.75|EPICAv1.1|Kythira|earthquake
+quakeml:eu.ahead/event/17501000_0000_000|1750-10---|42.143|24.750||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.33|EPICAv1.1|Sofia|earthquake
+quakeml:eu.ahead/event/17510618_0000_000|1751-06-18|37.710|27.008||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.69|EPICAv1.1|Samos|earthquake
+quakeml:eu.ahead/event/17520526_0000_000|1752-05-26|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/17520600_0000_000|1752-06---|37.782|20.896||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.25|EPICAv1.1|Zakynthos|earthquake
+quakeml:eu.ahead/event/17520729_0000_000|1752-07-29|41.360|26.655||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.97|EPICAv1.1|Havsa|earthquake
+quakeml:eu.ahead/event/17530306_0000_000|1753-03-06|38.072|22.396||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.21|EPICAv1.1|Zachole|earthquake
+quakeml:eu.ahead/event/17540615_0000_000|1754-06-15|37.800|22.800||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.00|EPICAv1.1|[Corinth]|earthquake
+quakeml:eu.ahead/event/17540700_0000_000|1754-07---|38.400|27.150||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/17540902_0000_000|1754-09-02|40.648|30.119||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.89|EPICAv1.1|Geyve|earthquake
+quakeml:eu.ahead/event/17550120_0000_000|1755-01-20|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981|||||Istanbul|earthquake
+quakeml:eu.ahead/event/17550224_0000_000|1755-02-24|39.100|26.550||AHEAD|EPICAv1.1|TAXE003||Mw|6.78|EPICAv1.1|Mytilene|earthquake
+quakeml:eu.ahead/event/17550226_0000_000|1755-02-26|42.500|21.900|10|AHEAD|EPICAv1.1|SHELE998||Mw|6.07|EPICAv1.1|Serbia|earthquake
+quakeml:eu.ahead/event/17560213_0000_000|1756-02-13|36.300|27.500||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.50|EPICAv1.1|Rhodos|earthquake
+quakeml:eu.ahead/event/17561020_0000_000|1756-10-20|38.395|21.833||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.52|EPICAv1.1|Nafpactos|earthquake
+quakeml:eu.ahead/event/17561126_0000_000|1756-11-26|40.666|26.882||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.96|EPICAv1.1|Everse|earthquake
+quakeml:eu.ahead/event/17570120_0000_000|1757-01-20|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/17571204_0000_000|1757-12-04|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981|||||Istanbul|earthquake
+quakeml:eu.ahead/event/17580500_0000_000|1758-05---|38.900|22.900||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.60|EPICAv1.1|Maliakos Gulf|earthquake
+quakeml:eu.ahead/event/17590613_0000_000|1759-06-13|38.179|20.487||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.26|EPICAv1.1|Argostoli|earthquake
+quakeml:eu.ahead/event/17590622_0000_000|1759-06-22|40.636|22.944||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.58|EPICAv1.1|Thessaloniki|earthquake
+quakeml:eu.ahead/event/17621102_0000_000|1762-11-02|40.150|26.400||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Canakkale|earthquake
+quakeml:eu.ahead/event/17630113_0000_000|1763-01-13|38.400|27.150||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/17630903_0000_000|1763-09-03|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|6.22|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/17650913_2200_000|1765-09-13T22:--:--|45.900|26.000||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|HAROMSZEK REGION|earthquake
+quakeml:eu.ahead/event/17651115_0000_000|1765-11-15|40.088|25.365||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.80|EPICAv1.1|Athos|earthquake
+quakeml:eu.ahead/event/17660000_0000_000|1766------|38.500|30.500||AHEAD|EPICAv1.1|SOYAL981|||||Suhut - Afyon|earthquake
+quakeml:eu.ahead/event/17660423_0000_000|1766-04-23|40.800|28.200||AHEAD|EPICAv1.1|SOYAL981|||||Çorlu, Buyuk Cekmece, Edirne|earthquake
+quakeml:eu.ahead/event/17660522_0000_000|1766-05-22|40.837|29.463||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.76|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/17660724_0000_000|1766-07-24|38.200|20.420||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.57|EPICAv1.1|Cephalonia|earthquake
+quakeml:eu.ahead/event/17660805_0000_000|1766-08-05|40.665|27.108||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.08|EPICAv1.1|Marmara Sea|earthquake
+quakeml:eu.ahead/event/17660905_0000_000|1766-09-05|38.410|27.200||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/17661109_0000_000|1766-11-09|39.883|22.183||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.21|EPICAv1.1|Elassona|earthquake
+quakeml:eu.ahead/event/17661113_0000_000|1766-11-13|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/17670326_0430_000|1767------|41.000|29.000||AHEAD|EPICAv1.1|SHAL974||Mw|5.89|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/17670207_0000_000|1767-02-07|38.367|26.133||AHEAD|EPICAv1.1|TAXE003||Mw|6.24|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/17670722_0400_000|1767-07-22T04:--:--|38.268|20.464||AHEAD|EPICAv1.1|MAKKO994a; PAPA003||Mw|6.65|EPICAv1.1|Cephalonia-Lixouri|earthquake
+quakeml:eu.ahead/event/17681005_0000_000|1768-10-05|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/17690000_0000_001|1769------|38.417|22.517||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.38|EPICAv1.1|Desfina|earthquake
+quakeml:eu.ahead/event/17690220_0000_000|1769-02-20|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/17690627_0000_000|1769-06-27|37.400|22.717||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.28|EPICAv1.1|Astros|earthquake
+quakeml:eu.ahead/event/17691012_1800_000|1769-10-12T18:--:--|38.583|20.726||AHEAD|EPICAv1.1|MAKKO994a; PAPA003||Mw|5.82|EPICAv1.1|Leukada|earthquake
+quakeml:eu.ahead/event/17691200_0000_000|1769-12---|35.600|25.500||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.80|EPICAv1.1|Heraklio|earthquake
+quakeml:eu.ahead/event/17700814_0000_000|1770-08-14|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.02|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/17710808_0000_000|1771-08-08|38.400|27.200||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/17710901_0000_000|1771-09-01|38.442|27.591||AHEAD|EPICAv1.1|TAXE003||Mw|6.60|EPICAv1.1|Kemalpasa|earthquake
+quakeml:eu.ahead/event/17720430_0000_000|1772-04-30|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.02|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/17721124_0745_000|1772-11-24T07:45:--|38.885|26.653||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.15|EPICAv1.1|Foca|earthquake
+quakeml:eu.ahead/event/17730315_0800_000|1773-03-15T08:--:--|39.182|22.756||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.15|EPICAv1.1|Almyros|earthquake
+quakeml:eu.ahead/event/17750416_0000_000|1775-04-16|37.938|22.930||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.23|EPICAv1.1|Corinthos|earthquake
+quakeml:eu.ahead/event/17760616_0000_000|1776-06-16|38.400|27.200||AHEAD|EPICAv1.1|SOYAL981||Mw|6.22|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/17761205_0000_000|1776-12-05|39.800|24.600||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.70|EPICAv1.1|Athos|earthquake
+quakeml:eu.ahead/event/17780118_0000_000|1778-01-18|45.500|26.600|130|AHEAD|EPICAv1.1|ONAL999||Mw|6.50|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/17780616_1830_000|1778-06-16T18:30:--|38.416|27.137||AHEAD|EPICAv1.1|TAXE003; SOYAL981||Mw|6.57|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/17780703_0230_000|1778-07-03T02:30:--|38.416|27.137||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.55|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/17780705_0130_000|1778-07-05T01:30:--|38.416|27.137||AHEAD|EPICAv1.1|TAXE003||Mw|6.07|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/17781001_1300_000|1778-10-01T13:--:--|38.416|27.137||AHEAD|EPICAv1.1|TAXE003; SOYAL981||Mw|6.06|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/17790203_0300_000|1779-02-03T03:--:--|40.100|24.700||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.30|EPICAv1.1|Athos|earthquake
+quakeml:eu.ahead/event/17800921_1400_000|1780-09-21T13:15:--|42.400|18.500||AHEAD|EPICAv1.1|HERA995||Mw|5.35|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/17801000_0000_000|1780-10---|35.020|25.720||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.79|EPICAv1.1|Hierapetra|earthquake
+quakeml:eu.ahead/event/17810908_0000_000|1781-09-08|39.633|22.417||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.23|EPICAv1.1|Larissa|earthquake
+quakeml:eu.ahead/event/17830309_0000_000|1783-03-09|37.530|22.070||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.94|EPICAv1.1|Stemnytsa|earthquake
+quakeml:eu.ahead/event/17830323_0500_000|1783-03-23T05:--:--|38.650|20.570||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.64|EPICAv1.1|Athani|earthquake
+quakeml:eu.ahead/event/17830601_0000_000|1783-06-01|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/17840318_0000_000|1784-03-18|46.100|25.700|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/17841106_0000_000|1784-11-06|41.120|25.390||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.63|EPICAv1.1|Komotini|earthquake
+quakeml:eu.ahead/event/17850210_0400_000|1785-02-10T04:--:--|38.256|21.742||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.42|EPICAv1.1|Patra|earthquake
+quakeml:eu.ahead/event/17850426_0000_000|1785-04-26|38.400|27.150||AHEAD|EPICAv1.1|SOYAL981|||||Izmir|earthquake
+quakeml:eu.ahead/event/17850624_0000_000|1785-06-24|38.467|23.600||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.18|EPICAv1.1|Chalkida|earthquake
+quakeml:eu.ahead/event/17860130_0000_000|1786-01-30|38.400|27.150||AHEAD|EPICAv1.1|SOYAL981|||||Izmir|earthquake
+quakeml:eu.ahead/event/17860205_0000_000|1786-02-05|39.624|19.920||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.52|EPICAv1.1|Corfu|earthquake
+quakeml:eu.ahead/event/17870316_0000_000|1787-03-16|45.700|26.600|100|AHEAD|EPICAv1.1|ONAL999||Mw|5.90|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/17870619_0300_000|1787-06-19T03:--:--|39.720|21.630||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.92|EPICAv1.1|Pyli|earthquake
+quakeml:eu.ahead/event/17880000_0000_000|1788------|45.200|19.900||AHEAD|EPICAv1.1|HERA995||Mw|5.77|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/17881015_0000_000|1788-10-15|37.566|22.798||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.21|EPICAv1.1|Nafplio|earthquake
+quakeml:eu.ahead/event/17890326_0000_000|1789-03-26|45.700|26.600||AHEAD|EPICAv1.1|ONAL999||||||earthquake
+quakeml:eu.ahead/event/17900406_1929_000|1790-04-06T19:29:--|45.700|26.600|150|AHEAD|EPICAv1.1|SHEB977; ONAL999||Mw|7.10|EPICAv1.1|[Vrancea deep]|earthquake
+quakeml:eu.ahead/event/17911102_0000_000|1791-11-02|37.781|20.883||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.79|EPICAv1.1|Gaitani|earthquake
+quakeml:eu.ahead/event/17931126_1800_000|1793-11-26T18:--:--|45.700|26.600||AHEAD|EPICAv1.1|ONAL999||||||earthquake
+quakeml:eu.ahead/event/17931208_0000_000|1793-12-08|45.700|24.500|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/17940611_0000_000|1794-06-11|38.377|22.384||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.89|EPICAv1.1|Galaxidhion|earthquake
+quakeml:eu.ahead/event/17940616_0000_000|1794-06-16|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981|||||Istanbul|earthquake
+quakeml:eu.ahead/event/17940805_0000_000|1794-08-05|40.206|29.659||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.08|EPICAv1.1|Proussa|earthquake
+quakeml:eu.ahead/event/17960800_0000_000|1796-08---|36.901|21.672||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.33|EPICAv1.1|Navarino|earthquake
+quakeml:eu.ahead/event/17970300_0000_000|1797-03---|40.300|24.900||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.60|EPICAv1.1|Athos|earthquake
+quakeml:eu.ahead/event/17980314_0700_000|1798-03-14T07:--:--|45.700|26.600|100|AHEAD|EPICAv1.1|ONAL999||Mw|5.90|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/17980629_0000_000|1798-06-29|36.149|22.988||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.38|EPICAv1.1|Kythira|earthquake
+quakeml:eu.ahead/event/18021026_1055_000|1802-10-26T10:55:--|45.700|26.600|150|AHEAD|EPICAv1.1|TATMO998; ONAL999||Mw|7.90|EPICAv1.1|[Vrancea deep]|earthquake
+quakeml:eu.ahead/event/18030815_0000_000|1803-08-15|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/18040608_0300_000|1804-06-08T03:--:--|38.256|21.742||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.42|EPICAv1.1|Patra|earthquake
+quakeml:eu.ahead/event/18050703_0400_000|1805-07-03T04:--:--|35.451|24.162||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.42|EPICAv1.1|Chania|earthquake
+quakeml:eu.ahead/event/18050917_0000_000|1805-09-17|37.983|23.733||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.92|EPICAv1.1|Athens|earthquake
+quakeml:eu.ahead/event/18060123_0000_000|1806-01-23|38.256|21.742||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.10|EPICAv1.1|Patra|earthquake
+quakeml:eu.ahead/event/18090207_0000_000|1809-02-07|39.958|26.236||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.28|EPICAv1.1|Eskistanbul|earthquake
+quakeml:eu.ahead/event/18090504_0000_000|1809-05-04|39.641|20.042||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.13|EPICAv1.1|Konispole|earthquake
+quakeml:eu.ahead/event/18100216_2215_000|1810-02-16T22:15:--|35.500|25.600|90|AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.50|EPICAv1.1|Heraklio|earthquake
+quakeml:eu.ahead/event/18110519_0000_000|1811-05-19|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.02|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/18110615_0000_000|1811-06-15|37.782|20.896||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.98|EPICAv1.1|Zakynthos|earthquake
+quakeml:eu.ahead/event/18120305_1230_000|1812-03-05T12:30:--|45.700|26.600|130|AHEAD|EPICAv1.1|ONAL999||Mw|6.50|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18120529_0000_000|1812-05-29|40.520|21.270||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.31|EPICAv1.1|Kastoria|earthquake
+quakeml:eu.ahead/event/18130201_0000_000|1813-02-01|45.700|26.600|120|AHEAD|EPICAv1.1|ONAL999||Mw|5.90|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18131210_1300_000|1813-12-10T13:--:--|39.685|20.575||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.37|EPICAv1.1|Ekklisochori|earthquake
+quakeml:eu.ahead/event/18131226_1330_000|1813-12-26T13:30:--|45.300|18.400||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18140100_0000_000|1814-01---|35.000|26.250||AHEAD|EPICAv1.1|SOYAL981|||||East of Crete|earthquake
+quakeml:eu.ahead/event/18150000_0000_001|1815------|38.834|20.708||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.26|EPICAv1.1|Leukada|earthquake
+quakeml:eu.ahead/event/18151200_0000_000|1815-12---|35.077|25.707||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.25|EPICAv1.1|Hierapetra|earthquake
+quakeml:eu.ahead/event/18160000_0000_000|1816------|41.300|19.800||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|Durres|earthquake
+quakeml:eu.ahead/event/18170000_0000_000|1817------|37.750|27.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Samos|earthquake
+quakeml:eu.ahead/event/18170823_0800_000|1817-08-23T06:--:--|38.241|22.075||AHEAD|EPICAv1.1|ALBAL017; PAPA003||Mw|6.54|EPICAv1.1|Aigio|earthquake
+quakeml:eu.ahead/event/18170930_0700_000|1817-09-30T07:--:--|45.700|26.600|120|AHEAD|EPICAv1.1|ONAL999||Mw|5.90|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18171031_0500_000|1817-10-31T05:--:--|38.087|27.057||AHEAD|EPICAv1.1|TAXE003; SOYAL981||Mw|5.76|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/18180410_0600_000|1818-04-10T06:--:--|45.770|21.270||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|TEMESVAR|earthquake
+quakeml:eu.ahead/event/18180423_0000_000|1818-04-23|42.683|23.317||AHEAD|EPICAv1.1|BGMDB010; PAPA003||Mw|6.48|EPICAv1.1|[Bulgaria]|earthquake
+quakeml:eu.ahead/event/18180907_0000_000|1818-09-18T11:--:--|42.600|23.400|10|AHEAD|EPICAv1.1|SHELE998||Mw|6.24|EPICAv1.1|Bulgaria|earthquake
+quakeml:eu.ahead/event/18190805_0000_000|1819-08-05|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/18200221_0000_000|1820-02-21|38.834|20.708||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.55|EPICAv1.1|Leukada|earthquake
+quakeml:eu.ahead/event/18200317_0000_000|1820-03-17|38.367|26.133||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|5.92|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/18201229_0345_000|1820-12-29T03:45:--|37.764|21.121||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.86|EPICAv1.1|Zakynthos|earthquake
+quakeml:eu.ahead/event/18210210_0030_000|1821-02-10T00:30:--|45.700|26.600|150|AHEAD|EPICAv1.1|ONAL999||Mw|6.60|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18211117_1330_000|1821-11-17T13:30:--|45.700|26.600|130|AHEAD|EPICAv1.1|SHEB977; ONAL999||Mw|6.50|EPICAv1.1|[Vrancea deep]|earthquake
+quakeml:eu.ahead/event/18230209_1650_000|1823-02-09T16:50:--|45.700|26.600|120|AHEAD|EPICAv1.1|ONAL999||Mw|5.90|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18230619_0000_000|1823-06-19|39.485|20.400||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.13|EPICAv1.1|Saghiada|earthquake
+quakeml:eu.ahead/event/18250107_0000_000|1825-01-07|38.400|27.200||AHEAD|EPICAv1.1|SOYAL981|||||Izmir|earthquake
+quakeml:eu.ahead/event/18250119_1145_000|1825-01-19T11:45:--|38.834|20.708||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.71|EPICAv1.1|Leukada|earthquake
+quakeml:eu.ahead/event/18260126_0000_000|1826-01-26|38.950|20.750||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.83|EPICAv1.1|Preveza|earthquake
+quakeml:eu.ahead/event/18260208_2020_000|1826-02-08T20:20:--|39.786|26.342||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.33|EPICAv1.1|Ezine|earthquake
+quakeml:eu.ahead/event/18260512_0000_000|1826-05-12|39.100|26.500||AHEAD|EPICAv1.1|SOYAL981|||||Lesbos, Izmir|earthquake
+quakeml:eu.ahead/event/18271014_1845_000|1827-10-14T18:45:--|45.700|26.600|140|AHEAD|EPICAv1.1|ONAL999||Mw|5.90|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18280615_0500_000|1828-06-15T05:--:--|38.416|27.137||AHEAD|EPICAv1.1|TAXE003; SOYAL981||Mw|5.96|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/18290223_0000_000|1829-02-23|38.400|27.200||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/18290505_0900_000|1829-05-05T09:--:--|41.135|24.500||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.96|EPICAv1.1|Drama|earthquake
+quakeml:eu.ahead/event/18290523_0000_000|1829-05-23|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Istanbul, Gelibolu|earthquake
+quakeml:eu.ahead/event/18291126_0140_000|1829-11-26T01:40:--|45.800|26.600|150|AHEAD|EPICAv1.1|SHEB977; ONAL999||Mw|7.30|EPICAv1.1|[Vrancea deep]|earthquake
+quakeml:eu.ahead/event/18310403_0000_000|1831-04-03|37.757|26.976||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|5.65|EPICAv1.1|Samos|earthquake
+quakeml:eu.ahead/event/18310803_0300_000|1831-08-03|45.700|26.600|100|AHEAD|EPICAv1.1|ONAL999||Mw|6.10|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18311106_0000_000|1831-11-06|38.395|21.833||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.92|EPICAv1.1|Nafpactos|earthquake
+quakeml:eu.ahead/event/18320219_0708_000|1832-02-19T07:08:--|45.400|24.200|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|5.77|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18330119_0000_000|1833-01-19|40.400|19.400||AHEAD|EPICAv1.1|UNITH003; SUKO975|||||Vlore|earthquake
+quakeml:eu.ahead/event/18330629_0000_000|1833-06-29|39.480|21.150||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.18|EPICAv1.1|Kastania|earthquake
+quakeml:eu.ahead/event/18340506_2000_000|1834-05-06T20:--:--|45.700|26.600|100|AHEAD|EPICAv1.1|KONUL999||Mw|5.30|EPICAv1.1|[Vrancea deep]|earthquake
+quakeml:eu.ahead/event/18340925_0000_000|1834-09-25|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981|||||Istanbul|earthquake
+quakeml:eu.ahead/event/18350421_2030_000|1835-04-21T20:30:--|45.700|26.600|130|AHEAD|EPICAv1.1|SHEB977; ONAL999||Mw|6.50|EPICAv1.1|[Vrancea deep]|earthquake
+quakeml:eu.ahead/event/18350830_0000_000|1835-08-30|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/18351125_0000_000|1835-11-25|40.150|26.600||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Canakkale|earthquake
+quakeml:eu.ahead/event/18360808_0000_000|1836-08-08|38.400|27.150||AHEAD|EPICAv1.1|SOYAL981||Mw|5.02|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/18370320_0945_000|1837-03-20T09:45:--|37.421|23.326||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.99|EPICAv1.1|Didyma|earthquake
+quakeml:eu.ahead/event/18371004_0000_000|1837-10-04|42.100|19.500||AHEAD|EPICAv1.1|SUKO975||Mw|5.14|EPICAv1.1|Shkoder|earthquake
+quakeml:eu.ahead/event/18380123_1836_000|1838-01-23T18:36:--|45.700|26.600|150|AHEAD|EPICAv1.1|SHEB977; ONAL999||Mw|7.50|EPICAv1.1|[Vrancea deep]|earthquake
+quakeml:eu.ahead/event/18390116_0000_000|1839-01-16|41.020|23.820||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.08|EPICAv1.1|Zichni|earthquake
+quakeml:eu.ahead/event/18391029_0000_000|1839-10-29|38.400|27.150||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/18400223_0000_000|1840-02-23|38.400|27.150||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/18401030_0929_000|1840-10-30T09:29:--|37.794|20.826||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.44|EPICAv1.1|Zakynthos|earthquake
+quakeml:eu.ahead/event/18411006_0230_000|1841-10-06T02:30:--|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/18411127_0000_000|1841-11-27|38.400|27.200||AHEAD|EPICAv1.1|SOYAL981|||||Izmir|earthquake
+quakeml:eu.ahead/event/18420418_0000_000|1842-04-18|37.058|22.150||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.21|EPICAv1.1|Mane|earthquake
+quakeml:eu.ahead/event/18420712_0000_000|1842-07-12|37.500|30.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Isparta, Burdur|earthquake
+quakeml:eu.ahead/event/18421015_0000_000|1842-10-15|38.400|27.200||AHEAD|EPICAv1.1|SOYAL981||Mw|5.02|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/18430725_1730_000|1843-07-25T17:30:--|45.770|21.270||AHEAD|EPICAv1.1|ZIAL988|||||Temesvár|earthquake
+quakeml:eu.ahead/event/18430905_0000_000|1843-09-05|41.119|20.091||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.18|EPICAv1.1|Elbasan|earthquake
+quakeml:eu.ahead/event/18430910_0000_000|1843-09-10|45.700|26.600|100|AHEAD|EPICAv1.1|ONAL999||Mw|5.90|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18431018_0000_000|1843-10-18|36.220|27.620||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.47|EPICAv1.1|Chalke|earthquake
+quakeml:eu.ahead/event/18440306_1910_000|1844-03-06T19:10:--|45.700|26.600|110|AHEAD|EPICAv1.1|ONAL999||Mw|6.00|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18450209_0000_000|1845-02-09|39.250|26.500||AHEAD|EPICAv1.1|SOYAL981||Mw|5.02|EPICAv1.1|Lesbos|earthquake
+quakeml:eu.ahead/event/18450623_0000_000|1845-06-23|38.600|27.500||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.70|EPICAv1.1|Manisa|earthquake
+quakeml:eu.ahead/event/18451009_0000_000|1845-10-09|39.300|26.300||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Lesbos|earthquake
+quakeml:eu.ahead/event/18451011_0000_001|1845-10-11|39.100|26.217||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.28|EPICAv1.1|Lisvori|earthquake
+quakeml:eu.ahead/event/18451201_0000_000|1845-12-01|39.100|26.500||AHEAD|EPICAv1.1|SOYAL981||Mw|6.22|EPICAv1.1|Lesbos, Chios, Izmir|earthquake
+quakeml:eu.ahead/event/18460311_0000_000|1846-03-11|38.500|26.500||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Izmir, Lesbos, Samos|earthquake
+quakeml:eu.ahead/event/18460328_1700_000|1846-03-28T17:--:--|35.800|25.000|90|AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.20|EPICAv1.1|Heraklio|earthquake
+quakeml:eu.ahead/event/18460610_0200_000|1846-06-10T02:--:--|37.057|22.032||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.78|EPICAv1.1|Messene|earthquake
+quakeml:eu.ahead/event/18460625_1000_000|1846-06-25T10:--:--|37.757|26.976||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.05|EPICAv1.1|Samos|earthquake
+quakeml:eu.ahead/event/18460625_1800_000|1846-06-25T18:--:--|38.416|27.137||AHEAD|EPICAv1.1|TAXE003; SOYAL981||Mw|6.30|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/18460703_0000_000|1846-07-03|37.744|26.788||AHEAD|EPICAv1.1|TAXE003||Mw|6.07|EPICAv1.1|Samos|earthquake
+quakeml:eu.ahead/event/18460919_0000_000|1846-09-19|40.400|26.650||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Gelibolu|earthquake
+quakeml:eu.ahead/event/18470629_0000_000|1847-06-29|37.850|27.800||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Aydin - Tire|earthquake
+quakeml:eu.ahead/event/18470704_0000_000|1847-07-04|40.400|26.650||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Gelibolu|earthquake
+quakeml:eu.ahead/event/18480000_0000_000|1848------|40.700|20.000||AHEAD|EPICAv1.1|SUKO975||Mw|6.42|EPICAv1.1|Berat|earthquake
+quakeml:eu.ahead/event/18480101_0000_000|1848-01-01|45.700|26.600|130|AHEAD|EPICAv1.1|ONAL999||Mw|6.50|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18480423_0000_000|1848-04-23|42.700|23.400||AHEAD|EPICAv1.1|SHELE998|||||Bulgaria|earthquake
+quakeml:eu.ahead/event/18481027_0000_000|1848-10-27|37.840|27.800||AHEAD|EPICAv1.1|SOYAL981||Mw|5.02|EPICAv1.1|Aydin|earthquake
+quakeml:eu.ahead/event/18490000_0000_000|1849------|37.750|30.550||AHEAD|EPICAv1.1|SOYAL981|||||Isparta|earthquake
+quakeml:eu.ahead/event/18500403_0310_000|1850-04-03T03:10:--|38.489|27.422||AHEAD|EPICAv1.1|TAXE003; SOYAL981||Mw|6.14|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/18500419_2300_000|1850-04-19T23:--:--|40.098|28.778||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.72|EPICAv1.1|Ulubat|earthquake
+quakeml:eu.ahead/event/18500709_0630_000|1850-07-09T06:30:--|37.800|27.800||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Aydin|earthquake
+quakeml:eu.ahead/event/18500710_0445_000|1850-07-10T04:45:--|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/18501013_0923_000|1850-10-13T09:23:--|38.400|27.200||AHEAD|EPICAv1.1|SOYAL981|||||Izmir and vicinity|earthquake
+quakeml:eu.ahead/event/18510228_1500_000|1851-02-28T15:--:--|36.575|29.215||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.79|EPICAv1.1|Leivesio|earthquake
+quakeml:eu.ahead/event/18510421_0000_000|1851-04-21|40.000|28.400||AHEAD|EPICAv1.1|SOYAL981||Mw|6.22|EPICAv1.1|Bursa|earthquake
+quakeml:eu.ahead/event/18510823_2100_000|1851-08-23T21:--:--|40.000|28.400||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Bursa|earthquake
+quakeml:eu.ahead/event/18511012_0600_000|1851-10-12T06:--:--|40.473|19.483||AHEAD|EPICAv1.1|SUKO975; PAPA003||Mw|6.82|EPICAv1.1|Vlore|earthquake
+quakeml:eu.ahead/event/18511017_0000_000|1851-10-17|40.700|20.000||AHEAD|EPICAv1.1|SUKO975||Mw|6.60|EPICAv1.1|Berat|earthquake
+quakeml:eu.ahead/event/18511020_0830_000|1851-10-20T08:30:--|41.100|20.100||AHEAD|EPICAv1.1|SUKO975||Mw|6.42|EPICAv1.1|Elbasan|earthquake
+quakeml:eu.ahead/event/18511229_1030_000|1851-12-29T10:30:--|40.736|19.845||AHEAD|EPICAv1.1|SUKO975; SUKO975||Mw|5.75|EPICAv1.1|Berat|earthquake
+quakeml:eu.ahead/event/18511229_1300_000|1851-12-29T13:--:--|40.700|20.000||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|[Berat]|earthquake
+quakeml:eu.ahead/event/18511229_1600_000|1851-12-29T16:--:--|40.700|20.000||AHEAD|EPICAv1.1|SUKO975||Mw|6.07|EPICAv1.1|[Berat]|earthquake
+quakeml:eu.ahead/event/18520714_0420_000|1852-07-14T04:20:--|38.666|22.433||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.92|EPICAv1.1|Gravia|earthquake
+quakeml:eu.ahead/event/18520826_0000_000|1852-08-26|41.600|19.500||AHEAD|EPICAv1.1|SUKO975||Mw|6.24|EPICAv1.1|Rodon|earthquake
+quakeml:eu.ahead/event/18521019_0325_000|1852-10-19T03:25:--|36.600|29.100||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Fethiye, Mugla|earthquake
+quakeml:eu.ahead/event/18530818_0830_000|1853-08-18T08:30:--|38.319|23.317||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.71|EPICAv1.1|Thebes|earthquake
+quakeml:eu.ahead/event/18531211_1505_000|1853-12-11T16:05:--|42.400|18.600||AHEAD|EPICAv1.1|HERA995||Mw|5.14|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18540730_0130_000|1854-07-30T01:30:--|39.650|20.365||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.04|EPICAv1.1|Delvino?|earthquake
+quakeml:eu.ahead/event/18541028_1215_000|1854-10-28T12:15:--|45.700|26.600|150|AHEAD|EPICAv1.1|ONAL999||Mw|6.50|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18550124_0440_000|1855-01-24T04:40:--|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/18550228_0130_000|1855-02-28T01:30:--|40.183|29.067||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.03|EPICAv1.1|Proussa|earthquake
+quakeml:eu.ahead/event/18550302_0000_000|1855-03-02|36.600|29.100||AHEAD|EPICAv1.1|SOYAL981||Mw|6.22|EPICAv1.1|Fethiye, Mugla|earthquake
+quakeml:eu.ahead/event/18550403_0000_000|1855-04-03|42.200|25.000|10|AHEAD|EPICAv1.1|GRAL978||Mw|5.53|EPICAv1.1|82 Balk.reg.|earthquake
+quakeml:eu.ahead/event/18550411_0000_000|1855-04-11|40.183|29.067||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.65|EPICAv1.1|Proussa|earthquake
+quakeml:eu.ahead/event/18550703_0130_000|1855-07-03T01:30:--|42.014|19.557||AHEAD|EPICAv1.1|ALBAL997b; SUKO975||Mw|5.65|EPICAv1.1|Shkoder|earthquake
+quakeml:eu.ahead/event/18550707_0000_000|1855-07-07|42.000|19.500||AHEAD|EPICAv1.1|SUKO975||Mw|5.14|EPICAv1.1|[Shkoder ]|earthquake
+quakeml:eu.ahead/event/18550716_0000_000|1855-07-16|42.000|19.500||AHEAD|EPICAv1.1|SUKO975||Mw|5.57|EPICAv1.1|Shkoder|earthquake
+quakeml:eu.ahead/event/18550719_0000_000|1855-07-19|42.000|19.500||AHEAD|EPICAv1.1|HERA995||Mw|5.14|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18550811_0000_000|1855-08-11|42.000|19.500||AHEAD|EPICAv1.1|SUKO975||Mw|5.14|EPICAv1.1|[Shkoder]|earthquake
+quakeml:eu.ahead/event/18550814_0000_000|1855-08-14|42.000|19.500||AHEAD|EPICAv1.1|SUKO975||Mw|5.57|EPICAv1.1|Shkoder|earthquake
+quakeml:eu.ahead/event/18551215_2130_000|1855-12-15T21:30:--|40.200|29.100||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Bursai Istanbul|earthquake
+quakeml:eu.ahead/event/18551218_0120_000|1855-12-18T01:20:--|38.400|27.200||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/18561012_0245_000|1856-10-12T02:45:--|35.600|25.800||AHEAD|EPICAv1.1|PAPA003||Mw|7.70|EPICAv1.1|Heraklio|earthquake
+quakeml:eu.ahead/event/18561125_1140_000|1856-11-25T11:40:--|38.367|26.133||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.13|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/18570000_0000_000|1857------|36.850|28.300||AHEAD|EPICAv1.1|SOYAL981|||||Marmaris|earthquake
+quakeml:eu.ahead/event/18570212_0300_000|1857-02-12T03:--:--|38.400|27.200||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/18571015_0330_000|1857-10-16T03:30:--|45.300|18.400||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18580000_0000_000|1858------|36.880|30.600||AHEAD|EPICAv1.1|SOYAL981|||||Antalya|earthquake
+quakeml:eu.ahead/event/18580108_0115_000|1858-01-08T01:15:--|43.400|28.700|20|AHEAD|EPICAv1.1|GRAL978||Mw|4.46|EPICAv1.1|83 Balk.reg.|earthquake
+quakeml:eu.ahead/event/18580221_0900_000|1858-02-21T09:--:--|37.870|22.880||AHEAD|EPICAv1.1|PAPA003||Mw|6.50|EPICAv1.1|Corinthos|earthquake
+quakeml:eu.ahead/event/18580405_0000_000|1858-04-05|39.667|20.850||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.92|EPICAv1.1|Jannena|earthquake
+quakeml:eu.ahead/event/18580419_0000_000|1858-04-19|40.200|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Bursa|earthquake
+quakeml:eu.ahead/event/18580427_0000_000|1858-04-27|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/18580616_0650_000|1858-06-16T06:50:--|38.900|27.800||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Akhisar, Manisa, izmir|earthquake
+quakeml:eu.ahead/event/18580920_0000_000|1858-09-20|40.200|20.100||AHEAD|EPICAv1.1|PAPA003||Mw|6.20|EPICAv1.1|Delvino|earthquake
+quakeml:eu.ahead/event/18580930_1000_000|1858-09-30T10:--:--|42.667|23.286||AHEAD|EPICAv1.1|BGMDB010; PAPA003||Mw|6.17|EPICAv1.1|[Bulgaria]|earthquake
+quakeml:eu.ahead/event/18581006_0000_000|1858-10-06|42.800|23.250|5|AHEAD|EPICAv1.1|GRAL978||Mw|5.53|EPICAv1.1|82 Balk.reg.|earthquake
+quakeml:eu.ahead/event/18581010_0000_000|1858-10-10|40.124|19.989||AHEAD|EPICAv1.1|SUKO975; PAPA003||Mw|6.36|EPICAv1.1|Delvino|earthquake
+quakeml:eu.ahead/event/18581111_0000_000|1858-11-11|42.700|23.200|10|AHEAD|EPICAv1.1|SHELE998||Mw|5.36|EPICAv1.1|Bulgaria|earthquake
+quakeml:eu.ahead/event/18581128_0000_000|1858-11-28|44.400|19.000||AHEAD|EPICAv1.1|HERA995||Mw|5.77|EPICAv1.1|[Eastern Bosnia]|earthquake
+quakeml:eu.ahead/event/18590313_1130_000|1859-03-13T11:30:--|40.500|19.500||AHEAD|EPICAv1.1|SUKO975||Mw|6.24|EPICAv1.1|Vlore|earthquake
+quakeml:eu.ahead/event/18590725_0000_000|1859-07-25|42.100|24.700|10|AHEAD|EPICAv1.1|GRAL978||Mw|6.07|EPICAv1.1|82 BALK.REG.|earthquake
+quakeml:eu.ahead/event/18590813_1130_000|1859-08-13T11:30:--|40.200|20.000||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|Gjirokastër &Turan|earthquake
+quakeml:eu.ahead/event/18590821_0400_000|1859-08-21T04:--:--|40.183|25.861||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.75|EPICAv1.1|Imroz|earthquake
+quakeml:eu.ahead/event/18590831_0630_000|1859-08-31T06:30:--|42.700|23.300||AHEAD|EPICAv1.1|HERA995||Mw|5.89|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18590912_1506_000|1859-09-12T15:06:--|40.100|19.700||AHEAD|EPICAv1.1|SUKO975||Mw|6.24|EPICAv1.1|Himarë|earthquake
+quakeml:eu.ahead/event/18590920_0000_000|1859-09-20|38.500|26.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Chios, Aegean Sea|earthquake
+quakeml:eu.ahead/event/18591017_0930_000|1859-10-17T09:30:--|46.100|20.900|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18600410_0000_000|1860-04-10|40.176|20.250||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.44|EPICAv1.1|Tepeleni|earthquake
+quakeml:eu.ahead/event/18600415_0000_000|1860-04-15|40.100|20.700||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|Leskovic & Konitsa|earthquake
+quakeml:eu.ahead/event/18600416_0000_000|1860-04-16|40.100|20.700||AHEAD|EPICAv1.1|SUKO975||Mw|6.24|EPICAv1.1|Konitsa|earthquake
+quakeml:eu.ahead/event/18600516_1655_000|1860-05-16T16:55:--|41.300|19.700||AHEAD|EPICAv1.1|SUKO975||Mw|6.24|EPICAv1.1|Ura e Beshirt|earthquake
+quakeml:eu.ahead/event/18600607_0000_000|1860-06-07|40.183|29.067||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.23|EPICAv1.1|Proussa|earthquake
+quakeml:eu.ahead/event/18600806_0000_000|1860-08-06|40.400|25.800||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.20|EPICAv1.1|Samothrace|earthquake
+quakeml:eu.ahead/event/18601202_0000_000|1860-12-02|39.300|29.700||AHEAD|EPICAv1.1|PAPA003||Mw|6.60|EPICAv1.1|Tavsanlu|earthquake
+quakeml:eu.ahead/event/18611226_0630_000|1861-12-26T08:28:--|38.207|22.126||AHEAD|EPICAv1.1|ALBAL017; PAPA003||Mw|6.69|EPICAv1.1|Western Gulf of Corinth|earthquake
+quakeml:eu.ahead/event/18620314_0000_000|1862-03-14|38.190|20.454||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.44|EPICAv1.1|Argostoli|earthquake
+quakeml:eu.ahead/event/18620324_0000_000|1862-03-24|36.400|27.400||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.30|EPICAv1.1|Rhodos|earthquake
+quakeml:eu.ahead/event/18620621_0530_000|1862-06-21T05:30:--|36.900|24.400|150|AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.00|EPICAv1.1|Melos|earthquake
+quakeml:eu.ahead/event/18621000_0000_000|1862-10---|40.000|30.100||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Sogut, Bilecik|earthquake
+quakeml:eu.ahead/event/18621004_0500_000|1862-10-04T05:--:--|40.474|19.490||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.21|EPICAv1.1|Vlore|earthquake
+quakeml:eu.ahead/event/18621007_0000_000|1862-10-07|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/18621016_0111_000|1862-10-16T01:10:--|45.700|26.600|130|AHEAD|EPICAv1.1|ONAL999||Mw|6.50|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18621103_0000_000|1862-11-03|38.750|30.550||AHEAD|EPICAv1.1|TAXE003||Mw|5.71|EPICAv1.1|Afion Karahissar|earthquake
+quakeml:eu.ahead/event/18621103_0300_000|1862-11-03T03:--:--|38.500|27.708||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.50|EPICAv1.1|Turgutlu|earthquake
+quakeml:eu.ahead/event/18630422_2130_000|1863-04-22T21:30:--|36.400|27.600|90|AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.50|EPICAv1.1|Rhodos|earthquake
+quakeml:eu.ahead/event/18631106_0000_000|1863-11-06|40.373|29.074||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.28|EPICAv1.1|Umurbey|earthquake
+quakeml:eu.ahead/event/18640614_0000_000|1864-06-14|40.580|25.401||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.11|EPICAv1.1|Genisea|earthquake
+quakeml:eu.ahead/event/18640809_1445_000|1864-08-09T14:45:--|46.000|30.000|28|AHEAD|EPICAv1.1|KOSH982||Mw|3.80|EPICAv1.1|Carpathians|earthquake
+quakeml:eu.ahead/event/18640821_0415_000|1864-08-21T04:15:--|41.100|20.100||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|Elbasan|earthquake
+quakeml:eu.ahead/event/18641002_0000_000|1864-10-02|36.133|29.584||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.78|EPICAv1.1|Castellorizo|earthquake
+quakeml:eu.ahead/event/18641021_0000_000|1864-10-21|39.319|23.105||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.96|EPICAv1.1|Syke|earthquake
+quakeml:eu.ahead/event/18650223_0000_000|1865-02-23|40.299|26.019||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.41|EPICAv1.1|Midili|earthquake
+quakeml:eu.ahead/event/18650427_0000_000|1865-04-27|45.200|28.400||AHEAD|EPICAv1.1|SHELE998||Mw|4.79|EPICAv1.1|[Galati]|earthquake
+quakeml:eu.ahead/event/18650723_2130_000|1865-07-23T21:30:--|39.430|26.251||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.60|EPICAv1.1|Molyvos|earthquake
+quakeml:eu.ahead/event/18651010_0000_000|1865-10-10|40.515|19.879||AHEAD|EPICAv1.1|SUKO975; PAPA003||Mw|6.27|EPICAv1.1|Rabije|earthquake
+quakeml:eu.ahead/event/18651011_0000_000|1865-10-11|37.757|26.976||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.78|EPICAv1.1|Samos|earthquake
+quakeml:eu.ahead/event/18651111_0000_000|1865-11-11|38.367|26.133||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.21|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/18660000_0000_000|1866------|38.300|31.900||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Ilgin, Konya|earthquake
+quakeml:eu.ahead/event/18660102_1000_000|1866-01-02T10:--:--|40.474|19.490||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.60|EPICAv1.1|Vlore|earthquake
+quakeml:eu.ahead/event/18660111_0000_000|1866-01-11|36.200|28.000||AHEAD|EPICAv1.1|SOYAL981|||||Rhodos|earthquake
+quakeml:eu.ahead/event/18660119_0000_000|1866-01-19|38.250|26.200||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Chios, Aegean Sea|earthquake
+quakeml:eu.ahead/event/18660122_1230_000|1866-01-22T12:30:--|38.367|26.133||AHEAD|EPICAv1.1|TAXE003||Mw|6.24|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/18660131_0000_000|1866-01-31|36.418|25.432||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.08|EPICAv1.1|Thera|earthquake
+quakeml:eu.ahead/event/18660202_0000_000|1866-02-02|38.367|26.133||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.15|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/18660206_0000_000|1866-02-06|36.149|22.988||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.33|EPICAv1.1|Kythira|earthquake
+quakeml:eu.ahead/event/18660214_0315_000|1866-02-14T03:15:--|40.200|29.100||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Bursa|earthquake
+quakeml:eu.ahead/event/18660228_0000_000|1866-02-28|40.500|19.500||AHEAD|EPICAv1.1|SUKO975||Mw|6.24|EPICAv1.1|Vlore|earthquake
+quakeml:eu.ahead/event/18660302_0000_000|1866-03-02|40.500|19.500||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|[Vlore]|earthquake
+quakeml:eu.ahead/event/18660302_1000_000|1866-03-02T10:--:--|40.500|19.500||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|Vlore|earthquake
+quakeml:eu.ahead/event/18660302_1430_000|1866-03-02T14:30:--|40.500|19.500||AHEAD|EPICAv1.1|SUKO975||Mw|6.07|EPICAv1.1|Vlore|earthquake
+quakeml:eu.ahead/event/18660306_0000_000|1866-03-06|40.500|19.500||AHEAD|EPICAv1.1|SUKO975||Mw|6.07|EPICAv1.1|Vlore|earthquake
+quakeml:eu.ahead/event/18660313_1800_000|1866-03-13T18:--:--|40.500|19.500||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|Vlore|earthquake
+quakeml:eu.ahead/event/18660425_0000_000|1866-04-25|38.400|27.200||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Izmir, selcuk|earthquake
+quakeml:eu.ahead/event/18660707_0742_000|1866-07-07T07:42:--|43.500|18.700||AHEAD|EPICAv1.1|HERA995||Mw|5.14|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18661117_0000_000|1866-11-06T09:--:--|42.500|23.700|25|AHEAD|EPICAv1.1|SHELE998||Mw|5.18|EPICAv1.1|Bulgaria|earthquake
+quakeml:eu.ahead/event/18661114_0300_000|1866-11-14T03:--:--|42.250|23.333|15|AHEAD|EPICAv1.1|GRAL978||Mw|5.18|EPICAv1.1|82 BALK.REG.|earthquake
+quakeml:eu.ahead/event/18661204_0000_000|1866-12-04|40.080|20.148||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.39|EPICAv1.1|Argyrocastro|earthquake
+quakeml:eu.ahead/event/18661219_0000_000|1866-12-19|42.750|23.250|5|AHEAD|EPICAv1.1|GRAL978||Mw|5.89|EPICAv1.1|82 Balk.reg.|earthquake
+quakeml:eu.ahead/event/18670127_0000_000|1867-01-27|39.600|20.800||AHEAD|EPICAv1.1|PAPA003||Mw|6.20|EPICAv1.1|Jannena|earthquake
+quakeml:eu.ahead/event/18670204_0419_000|1867-02-04T04:19:--|38.233|20.424||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.15|EPICAv1.1|Lixouri|earthquake
+quakeml:eu.ahead/event/18670307_1800_000|1867-03-07T18:--:--|39.238|26.264||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.85|EPICAv1.1|Kloumidados|earthquake
+quakeml:eu.ahead/event/18670310_0900_000|1867-03-10T09:--:--|39.300|26.200||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Lesbos|earthquake
+quakeml:eu.ahead/event/18670329_0000_000|1867-03-29|41.150|24.130||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.05|EPICAv1.1|Drama|earthquake
+quakeml:eu.ahead/event/18670411_0000_000|1867-04-11|39.300|26.500||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Lesbos, Edremit, Ayvalik|earthquake
+quakeml:eu.ahead/event/18670722_0300_000|1867-07-22T03:--:--|39.300|26.200||AHEAD|EPICAv1.1|SOYAL981||Mw|6.22|EPICAv1.1|Lesbos, Izmir|earthquake
+quakeml:eu.ahead/event/18670920_0000_000|1867-09-20|36.722|22.424||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.49|EPICAv1.1|Maroulia|earthquake
+quakeml:eu.ahead/event/18680420_0000_000|1868-04-20|36.000|28.000||AHEAD|EPICAv1.1|SOYAL981|||||Rhodos|earthquake
+quakeml:eu.ahead/event/18680423_0000_000|1868-04-23|39.300|26.400||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Lesbos, Çanakkale|earthquake
+quakeml:eu.ahead/event/18680503_0000_000|1868-05-03|37.670|26.820||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.78|EPICAv1.1|Pagondas|earthquake
+quakeml:eu.ahead/event/18680515_0428_000|1868-05-15T04:28:--|37.712|26.905||AHEAD|EPICAv1.1|TAXE003||Mw|5.71|EPICAv1.1|Pagondas|earthquake
+quakeml:eu.ahead/event/18681003_0000_000|1868-10-03|39.064|23.406||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.30|EPICAv1.1|Skiathos|earthquake
+quakeml:eu.ahead/event/18681113_0745_000|1868-11-13T07:45:--|45.700|26.600|150|AHEAD|EPICAv1.1|ONAL999||Mw|6.80|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18681127_2039_000|1868-11-27T20:30:--|45.700|26.600|135|AHEAD|EPICAv1.1|ONAL999||Mw|6.50|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18690318_0000_000|1869-03-18|40.500|19.500||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|VLORE|earthquake
+quakeml:eu.ahead/event/18690414_0900_000|1869-04-14T09:--:--|41.000|20.000||AHEAD|EPICAv1.1|HERA995||Mw|5.53|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18690418_0000_000|1869-04-18|36.500|27.600||AHEAD|EPICAv1.1|PAPA003||Mw|6.80|EPICAv1.1|Syme|earthquake
+quakeml:eu.ahead/event/18690814_0000_000|1869-08-14|40.301|19.637||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.02|EPICAv1.1|Chimara|earthquake
+quakeml:eu.ahead/event/18690901_0000_000|1869-09-01|41.314|19.446||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.23|EPICAv1.1|Durres|earthquake
+quakeml:eu.ahead/event/18691201_1800_000|1869-12-01T18:--:--|37.035|28.335||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.77|EPICAv1.1|Marmaris|earthquake
+quakeml:eu.ahead/event/18691228_0000_000|1869-12-28|38.827|20.669||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.69|EPICAv1.1|Leukada|earthquake
+quakeml:eu.ahead/event/18700103_0000_000|1870-01-03|40.500|26.500||AHEAD|EPICAv1.1|SOYAL981|||||Saros Bay|earthquake
+quakeml:eu.ahead/event/18700222_0000_000|1870-02-22|36.515|28.750||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.07|EPICAv1.1|Makri|earthquake
+quakeml:eu.ahead/event/18700414_1000_000|1870-04-14T10:--:--|41.000|21.000||AHEAD|EPICAv1.1|HERA995||Mw|5.89|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18700711_0330_000|1870-07-11T03:30:--|39.100|26.550||AHEAD|EPICAv1.1|TAXE003; SOYAL981||Mw|5.49|EPICAv1.1|Mytilene|earthquake
+quakeml:eu.ahead/event/18700714_0000_000|1870-07-14|41.700|26.600||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Edirne|earthquake
+quakeml:eu.ahead/event/18700801_0041_000|1870-08-01T00:41:--|38.480|22.550||AHEAD|EPICAv1.1|PAPA003||Mw|6.80|EPICAv1.1|Arachova|earthquake
+quakeml:eu.ahead/event/18700810_1110_000|1870-08-10T11:10:--|39.900|27.300||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Balikesir, Canakkalr|earthquake
+quakeml:eu.ahead/event/18700928_0000_000|1870-09-28|41.314|19.446||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.49|EPICAv1.1|Durres|earthquake
+quakeml:eu.ahead/event/18701210_0000_000|1870-12-10|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.02|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/18710120_0516_000|1871-01-20T05:16:--|44.900|22.350||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|MEHADIA|earthquake
+quakeml:eu.ahead/event/18710224_0100_000|1871-02-24T01:--:--|40.200|29.100||AHEAD|EPICAv1.1|SOYAL981|||||Bursa|earthquake
+quakeml:eu.ahead/event/18710409_0000_000|1871-04-09|39.624|19.920||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.78|EPICAv1.1|Corfu|earthquake
+quakeml:eu.ahead/event/18710607_0000_000|1871-06-07|36.800|28.200||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Marmaris, Sporades Islands|earthquake
+quakeml:eu.ahead/event/18711011_0000_000|1871-10-11|40.400|26.700||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Gelibolu|earthquake
+quakeml:eu.ahead/event/18711102_0120_000|1871-11-02T01:20:--|45.800|27.500|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|4.46|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18711107_1400_000|1871-11-07T14:--:--|37.887|27.088||AHEAD|EPICAv1.1|TAXE003||Mw|5.71|EPICAv1.1|Ahmetbeyli|earthquake
+quakeml:eu.ahead/event/18720113_1015_000|1872-01-13T10:15:--|40.400|27.800||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Erdek|earthquake
+quakeml:eu.ahead/event/18720117_0000_000|1872-01-17|40.200|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Bursa|earthquake
+quakeml:eu.ahead/event/18720211_0000_000|1872-02-11|39.639|20.167||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.48|EPICAv1.1|Saghiada|earthquake
+quakeml:eu.ahead/event/18720226_0000_000|1872-02-26|37.800|26.800||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Samos|earthquake
+quakeml:eu.ahead/event/18720306_0000_000|1872-03-06|37.800|26.800||AHEAD|EPICAv1.1|SOYAL981|||||Samos Island|earthquake
+quakeml:eu.ahead/event/18720407_0300_000|1872-04-07T03:--:--|37.700|26.900||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Samos|earthquake
+quakeml:eu.ahead/event/18720519_1940_000|1872-05-19T19:40:--|45.300|25.200|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|3.15|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18730113_1015_000|1873-01-13T10:15:--|40.180|25.920||AHEAD|EPICAv1.1|TAXE003; SOYAL981||Mw|6.13|EPICAv1.1|Imroz|earthquake
+quakeml:eu.ahead/event/18730201_0100_000|1873-02-01T01:--:--|38.087|27.057||AHEAD|EPICAv1.1|TAXE003||Mw|5.89|EPICAv1.1|Samos|earthquake
+quakeml:eu.ahead/event/18730201_0113_000|1873-02-01T01:13:--|37.729|26.938||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.16|EPICAv1.1|Samos|earthquake
+quakeml:eu.ahead/event/18730201_2300_000|1873-02-01T23:--:--|37.757|26.976||AHEAD|EPICAv1.1|TAXE003; SOYAL981||Mw|6.49|EPICAv1.1|Samos|earthquake
+quakeml:eu.ahead/event/18730602_0000_000|1873-06-02|36.500|27.200||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Nisyros Island, Aegean Sea|earthquake
+quakeml:eu.ahead/event/18730626_0000_000|1873-06-26|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981|||||Istanbul|earthquake
+quakeml:eu.ahead/event/18730725_0000_000|1873-07-25|37.730|23.070||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.92|EPICAv1.1|Epidauros|earthquake
+quakeml:eu.ahead/event/18731025_0000_000|1873-10-25|37.804|21.167||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.26|EPICAv1.1|Zakynthos|earthquake
+quakeml:eu.ahead/event/18731101_0000_000|1873-11-01|38.760|30.550||AHEAD|EPICAv1.1|SOYAL981|||||Afyonkarahisar|earthquake
+quakeml:eu.ahead/event/18731109_0000_000|1873-11-09|40.500|25.600||AHEAD|EPICAv1.1|SOYAL981|||||Samothrake Island|earthquake
+quakeml:eu.ahead/event/18740318_0500_000|1874-03-18T05:--:--|38.420|23.807||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.54|EPICAv1.1|Eretria|earthquake
+quakeml:eu.ahead/event/18740506_0200_000|1874-05-06T02:--:--|42.100|23.400|10|AHEAD|EPICAv1.1|SHELE998||Mw|5.71|EPICAv1.1|Bulgaria|earthquake
+quakeml:eu.ahead/event/18740628_0000_000|1874-06-28|37.800|26.800||AHEAD|EPICAv1.1|SOYAL981|||||Samos, Aegean Sea|earthquake
+quakeml:eu.ahead/event/18740705_0000_000|1874-07-05|39.200|26.300||AHEAD|EPICAv1.1|SOYAL981|||||Lesbos Island, Aegean Sea|earthquake
+quakeml:eu.ahead/event/18740818_0000_000|1874-08-18|40.200|26.400||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Canakkale, Edremit, Balikesir|earthquake
+quakeml:eu.ahead/event/18741116_0000_000|1874-11-16|36.500|27.900||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.00|EPICAv1.1|Rhodos|earthquake
+quakeml:eu.ahead/event/18741118_0500_000|1874-11-18T05:--:--|39.100|26.900||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Izmir and Lesbos|earthquake
+quakeml:eu.ahead/event/18750307_0000_000|1875-02-14|43.300|26.900|15|AHEAD|EPICAv1.1|GRAL978||Mw|5.44|EPICAv1.1|82 BALK.REG.|earthquake
+quakeml:eu.ahead/event/18750305_0000_000|1875-03-05|40.200|26.400||AHEAD|EPICAv1.1|SOYAL981|||||Canakkale|earthquake
+quakeml:eu.ahead/event/18750421_0905_000|1875-04-21T09:05:--|45.970|20.770||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|LOVRIN|earthquake
+quakeml:eu.ahead/event/18750503_0900_000|1875-05-03T09:--:--|38.100|30.100||AHEAD|EPICAv1.1|SOYAL981||Mw|6.77|EPICAv1.1|Dinar-Afyonkarahisar|earthquake
+quakeml:eu.ahead/event/18750511_0000_000|1875-05-11|38.700|29.400||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Usak|earthquake
+quakeml:eu.ahead/event/18750511_0500_000|1875-05-11T05:--:--|38.400|27.200||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/18750705_0000_000|1875-07-05|37.757|26.976||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.39|EPICAv1.1|Samos|earthquake
+quakeml:eu.ahead/event/18750717_0000_000|1875-07-17|37.750|26.900||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Samos Island|earthquake
+quakeml:eu.ahead/event/18750831_0000_000|1875-08-31|37.800|26.800||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Samos|earthquake
+quakeml:eu.ahead/event/18751101_0000_000|1875-11-01|38.559|26.567||AHEAD|EPICAv1.1|TAXE003; SOYAL981||Mw|5.69|EPICAv1.1|Karaburun|earthquake
+quakeml:eu.ahead/event/18751223_0400_000|1875-12-23T04:--:--|40.200|26.400||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Canakkale, Ezine|earthquake
+quakeml:eu.ahead/event/18760101_0000_000|1876-01-01|37.700|26.800||AHEAD|EPICAv1.1|SOYAL981|||||Samos Island, Aegean Sea|earthquake
+quakeml:eu.ahead/event/18760201_1600_000|1876-02-01T16:--:--|45.970|20.770||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|LOVRIN|earthquake
+quakeml:eu.ahead/event/18760417_0000_000|1876-04-17|40.200|29.100||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Bursa|earthquake
+quakeml:eu.ahead/event/18760513_0600_000|1876-05-13T06:--:--|38.800|30.500||AHEAD|EPICAv1.1|SOYAL981||Mw|6.77|EPICAv1.1|Afyonkarahisar|earthquake
+quakeml:eu.ahead/event/18760600_0000_000|1876-06---|37.700|30.200||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Burdur|earthquake
+quakeml:eu.ahead/event/18760603_0000_000|1876-06-03|42.400|19.300||AHEAD|EPICAv1.1|HERA995||Mw|5.14|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18760604_2350_000|1876-06-04T23:50:--|42.400|19.300||AHEAD|EPICAv1.1|SUKO975||Mw|5.14|EPICAv1.1|Podgorica|earthquake
+quakeml:eu.ahead/event/18760605_0050_000|1876-06-05|42.400|19.300||AHEAD|EPICAv1.1|HERA995||Mw|5.14|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18760626_0000_000|1876-06-26|37.846|22.771||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.85|EPICAv1.1|Nemea|earthquake
+quakeml:eu.ahead/event/18761025_0400_000|1876-10-25T04:--:--|40.200|26.400||AHEAD|EPICAv1.1|SOYAL981||Mw|5.02|EPICAv1.1|Canakkale|earthquake
+quakeml:eu.ahead/event/18761206_0830_000|1876-12-06T08:30:--|46.000|18.700||AHEAD|EPICAv1.1|ZIAL988||Mw|4.46|EPICAv1.1|Mohács|earthquake
+quakeml:eu.ahead/event/18771013_0000_000|1877-10-13|40.703|27.592||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.30|EPICAv1.1|Marmaras|earthquake
+quakeml:eu.ahead/event/18771013_0846_000|1877-10-13T08:46:--|37.768|26.908||AHEAD|EPICAv1.1|TAXE003||Mw|6.24|EPICAv1.1|Kokkari|earthquake
+quakeml:eu.ahead/event/18771014_1935_000|1877-10-14T19:35:--|37.774|26.874||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|5.92|EPICAv1.1|Kokkari|earthquake
+quakeml:eu.ahead/event/18771101_0835_000|1877-11-01T08:35:--|40.600|27.600||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Marmara Islands|earthquake
+quakeml:eu.ahead/event/18780300_0000_000|1878-03---|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981|||||Istanbul|earthquake
+quakeml:eu.ahead/event/18780409_0000_000|1878-04-09|37.850|27.850||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Aydin, Izmir|earthquake
+quakeml:eu.ahead/event/18780419_0000_000|1878-04-19|40.735|30.106||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.25|EPICAv1.1|Nicomedea|earthquake
+quakeml:eu.ahead/event/18780704_1000_000|1878-07-04T10:--:--|40.600|20.600||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|Korçë|earthquake
+quakeml:eu.ahead/event/18791010_1545_000|1879-10-10T15:45:--|44.700|21.600||AHEAD|EPICAv1.1|HERA995||Mw|5.77|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18791010_1830_000|1879-10-10T18:30:--|44.700|21.600||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18791010_1930_000|1879-10-10T19:30:--|44.700|21.600||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18791011_0100_000|1879-10-11T01:--:--|44.700|21.600||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18791011_0245_000|1879-10-11T02:45:--|44.700|21.600||AHEAD|EPICAv1.1|HERA995||Mw|5.77|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18791011_1045_000|1879-10-11T10:45:--|44.700|21.600||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18791017_0253_000|1879-10-17T02:53:--|44.700|21.600||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18791020_1045_000|1879-10-21T10:45:--|44.700|21.600||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18791031_1830_000|1879-10-31T18:30:--|46.100|20.600|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18791031_1831_000|1879-10-31T18:31:--|45.900|20.400|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18791101_0600_000|1879-11-01T06:--:--|46.000|20.500|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18791119_2310_000|1879-11-19T23:10:--|45.800|21.300|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18791207_2300_000|1879-12-07T23:--:--|44.900|21.430||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|FEHERTEMPLOM|earthquake
+quakeml:eu.ahead/event/18791222_0403_000|1879-12-22T04:03:--|44.700|21.600||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18800223_2130_000|1880-02-23T21:30:--|44.500|21.600||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18800301_0245_000|1880-03-01T02:45:--|44.700|21.600|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18800413_1220_000|1880-04-13T12:20:--|44.600|21.600||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18800722_0000_000|1880-07-22|38.100|27.800||AHEAD|EPICAv1.1|SOYAL981||Mw|6.22|EPICAv1.1|Tire - Izmir|earthquake
+quakeml:eu.ahead/event/18800729_0445_000|1880-07-29T04:45:--|38.561|27.238||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.23|EPICAv1.1|Menemen|earthquake
+quakeml:eu.ahead/event/18801000_0000_000|1880-10---|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981|||||Istanbul|earthquake
+quakeml:eu.ahead/event/18801024_1930_000|1880-10-24T19:30:--|45.850|20.880||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|JECSA|earthquake
+quakeml:eu.ahead/event/18801200_0000_000|1880-12---|39.200|26.500||AHEAD|EPICAv1.1|SOYAL981||Mw|5.02|EPICAv1.1|Lesbos|earthquake
+quakeml:eu.ahead/event/18801225_1430_000|1880-12-25T14:30:--|45.700|26.600|130|AHEAD|EPICAv1.1|ONAL999||Mw|6.80|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18810403_1335_000|1881-04-03T13:35:--|38.220|26.195||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.47|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/18810403_1600_000|1881-04-03T16:--:--|38.367|26.133||AHEAD|EPICAv1.1|TAXE003||Mw|5.89|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/18810411_0800_000|1881-04-11T08:--:--|38.367|26.133||AHEAD|EPICAv1.1|TAXE003||Mw|5.89|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/18810411_1915_000|1881-04-11T19:15:--|38.367|26.133||AHEAD|EPICAv1.1|TAXE003||Mw|5.89|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/18810411_1917_000|1881-04-11T19:17:--|38.367|26.133||AHEAD|EPICAv1.1|TAXE003||Mw|5.89|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/18810412_1830_000|1881-04-12T18:30:--|38.367|26.133||AHEAD|EPICAv1.1|TAXE003||Mw|6.24|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/18811004_0000_000|1881-10-04|40.400|26.700||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Gelibolu Edirne|earthquake
+quakeml:eu.ahead/event/18811230_0000_000|1881-12-30|40.200|29.100||AHEAD|EPICAv1.1|SOYAL981||Mw|5.02|EPICAv1.1|Bursa|earthquake
+quakeml:eu.ahead/event/18820321_0000_000|1882-03-21|38.400|26.100||AHEAD|EPICAv1.1|SOYAL981|||||Chios|earthquake
+quakeml:eu.ahead/event/18820401_0000_000|1882-04-01|39.075|26.150||AHEAD|EPICAv1.1|TAXE003||Mw|5.71|EPICAv1.1|Mesotopos|earthquake
+quakeml:eu.ahead/event/18830408_0000_000|1883-04-08|37.700|26.800||AHEAD|EPICAv1.1|SOYAL981|||||Samos Island, Aegean Sea|earthquake
+quakeml:eu.ahead/event/18831015_1530_000|1883-10-15T15:30:--|38.300|26.432||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.73|EPICAv1.1|Cesme|earthquake
+quakeml:eu.ahead/event/18831101_0000_000|1883-11-01|38.338|26.642||AHEAD|EPICAv1.1|TAXE003; SOYAL981||Mw|5.94|EPICAv1.1|Cesme|earthquake
+quakeml:eu.ahead/event/18840123_0000_000|1884-01-23|39.800|26.300||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Ezine, Canakkale|earthquake
+quakeml:eu.ahead/event/18840201_0000_000|1884-02-01|40.200|29.100||AHEAD|EPICAv1.1|SOYAL981|||||Bursa|earthquake
+quakeml:eu.ahead/event/18840228_0000_000|1884-02-28|38.400|27.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Urla, Izmir|earthquake
+quakeml:eu.ahead/event/18840324_1959_000|1884-03-24T19:59:--|45.260|18.450||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18840513_0000_000|1884-05-13|40.400|27.800||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Bandirma and Erdek|earthquake
+quakeml:eu.ahead/event/18841000_0000_000|1884-10---|38.400|27.200||AHEAD|EPICAv1.1|SOYAL981|||||Izmir, çesme|earthquake
+quakeml:eu.ahead/event/18841204_0000_000|1884-12-04|38.400|27.200||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/18850328_0000_000|1885-03-28|37.125|21.959||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.08|EPICAv1.1|Messene|earthquake
+quakeml:eu.ahead/event/18850600_0000_000|1885-06---|37.850|28.200||AHEAD|EPICAv1.1|SOYAL981|||||Nazilli, Bozdogan - Aydin|earthquake
+quakeml:eu.ahead/event/18850800_0000_000|1885-08---|38.350|28.500||AHEAD|EPICAv1.1|SOYAL981|||||Alasehir, Manisa|earthquake
+quakeml:eu.ahead/event/18860400_0000_000|1886-04---|37.800|29.100||AHEAD|EPICAv1.1|SOYAL981|||||Denizli|earthquake
+quakeml:eu.ahead/event/18860800_0000_000|1886-08---|41.000|29.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Istanbul|earthquake
+quakeml:eu.ahead/event/18860827_0000_000|1886-08-27|36.988|21.467||AHEAD|EPICAv1.1|SAKAL010; PAPA003||Mw|7.17|EPICAv1.1|Philiatra|earthquake
+quakeml:eu.ahead/event/18860904_0000_000|1886-09-04|39.054|27.018||AHEAD|EPICAv1.1|TAXE003; SOYAL981||Mw|5.54|EPICAv1.1|Ayvalik|earthquake
+quakeml:eu.ahead/event/18861025_1830_000|1886-10-25T18:30:--|43.900|20.300||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18861127_1005_000|1886-11-27T10:05:--|38.345|26.220||AHEAD|EPICAv1.1|TAXE003; SOYAL981||Mw|6.04|EPICAv1.1|Chios|earthquake
+quakeml:eu.ahead/event/18870100_0000_000|1887-01---|37.800|29.100||AHEAD|EPICAv1.1|SOYAL981|||||Denizli and vicinity|earthquake
+quakeml:eu.ahead/event/18870514_0730_000|1887-05-14T07:30:--|40.209|24.617||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|7.00|EPICAv1.1|Myrina|earthquake
+quakeml:eu.ahead/event/18870710_0400_000|1887-07-10T04:--:--|46.000|21.200||AHEAD|EPICAv1.1|ZIAL988||Mw|4.13|EPICAv1.1|Vinga|earthquake
+quakeml:eu.ahead/event/18870717_0745_000|1887-07-17T07:45:--|35.700|25.800|100|AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.20|EPICAv1.1|Heraklio|earthquake
+quakeml:eu.ahead/event/18870806_0000_000|1887-08-06|36.900|28.700||AHEAD|EPICAv1.1|SOYAL981||Mw|5.82|EPICAv1.1|Köycegiz, Mugla, Cine|earthquake
+quakeml:eu.ahead/event/18870900_0000_000|1887-09---|40.200|29.100||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Bursa|earthquake
+quakeml:eu.ahead/event/18871003_2253_000|1887-10-03T22:53:--|38.053|22.647||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.27|EPICAv1.1|Xylokastro|earthquake
+quakeml:eu.ahead/event/18880315_0000_000|1888-03-15|38.400|26.100||AHEAD|EPICAv1.1|SOYAL981|||||Chios, Aegean Sea|earthquake
+quakeml:eu.ahead/event/18880500_0000_000|1888-05---|38.400|26.100||AHEAD|EPICAv1.1|SOYAL981|||||Chios, Aegean sea - Izmir|earthquake
+quakeml:eu.ahead/event/18880819_0456_000|1888-08-19T04:56:--|45.700|26.600|100|AHEAD|EPICAv1.1|ONAL999||Mw|6.50|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18880909_0000_000|1888-09-09T17:15:--|38.250|22.072||AHEAD|EPICAv1.1|ALBAL017; PAPA003||Mw|6.20|EPICAv1.1|Aigio|earthquake
+quakeml:eu.ahead/event/18881000_0000_000|1888-10---|38.200|28.000||AHEAD|EPICAv1.1|SOYAL981|||||Izmir, Aydin, Odemis - Izmir|earthquake
+quakeml:eu.ahead/event/18890401_0900_000|1889-04-01T09:--:--|39.500|20.500||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|Paramythia|earthquake
+quakeml:eu.ahead/event/18890825_0000_000|1889-08-25T19:13:--|38.517|21.384||AHEAD|EPICAv1.1|ALBAL017; PAPA003||Mw|6.53|EPICAv1.1|Aitoliko|earthquake
+quakeml:eu.ahead/event/18891026_0119_000|1889-10-26T01:19:--|39.194|25.987||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.78|EPICAv1.1|Chidyra|earthquake
+quakeml:eu.ahead/event/18891103_0000_000|1889-11-03|39.300|26.300||AHEAD|EPICAv1.1|SOYAL981|||||Lesbos|earthquake
+quakeml:eu.ahead/event/18891121_0000_000|1889-11-21|39.225|26.051||AHEAD|EPICAv1.1|TAXE003||Mw|5.89|EPICAv1.1|Vatoussa|earthquake
+quakeml:eu.ahead/event/18900309_0000_000|1890-03-09|36.800|27.250||AHEAD|EPICAv1.1|SOYAL981|||||Kos Island, Aegean sea|earthquake
+quakeml:eu.ahead/event/18900425_0000_000|1890-04-25|39.300|26.300||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Lesbos|earthquake
+quakeml:eu.ahead/event/18900510_1005_000|1890-05-10T10:05:--|42.200|25.000|18|AHEAD|EPICAv1.1|SHELE998||Mw|5.53|EPICAv1.1|Bulgaria|earthquake
+quakeml:eu.ahead/event/18900521_0000_000|1890-05-21|39.500|20.500||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|Margariti|earthquake
+quakeml:eu.ahead/event/18900607_0415_000|1890-06-07T04:15:--|42.450|23.708||AHEAD|EPICAv1.1|BGMDB010; SHELE998||Mw|5.15|EPICAv1.1|[Bulgaria]|earthquake
+quakeml:eu.ahead/event/18900615_1825_000|1890-06-15T18:25:--|45.670|21.180||AHEAD|EPICAv1.1|ZIAL988||Mw|4.13|EPICAv1.1|Temesság|earthquake
+quakeml:eu.ahead/event/18900626_0000_000|1890-06-26|38.533|25.567||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|5.83|EPICAv1.1|Psara|earthquake
+quakeml:eu.ahead/event/18901209_0700_000|1890-12-09T07:--:--|43.100|25.700|8|AHEAD|EPICAv1.1|GRAL978||Mw|4.13|EPICAv1.1|82 Balk.reg.|earthquake
+quakeml:eu.ahead/event/18901214_1825_000|1890-12-14T18:25:--|37.857|27.260||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.10|EPICAv1.1|Kusadasi|earthquake
+quakeml:eu.ahead/event/18910326_0000_000|1891-03-26|38.400|26.100||AHEAD|EPICAv1.1|SOYAL981||Mw|5.42|EPICAv1.1|Chios, Aegean Sea|earthquake
+quakeml:eu.ahead/event/18910407_0000_000|1891-04-07|38.400|26.100||AHEAD|EPICAv1.1|SOYAL981||Mw|4.63|EPICAv1.1|Chios, Aegean Sea|earthquake
+quakeml:eu.ahead/event/18910511_0000_000|1891-05-11|37.619|24.538||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.33|EPICAv1.1|Kythnos|earthquake
+quakeml:eu.ahead/event/18910627_0000_000|1891-06-27|38.950|20.750||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.78|EPICAv1.1|Preveza|earthquake
+quakeml:eu.ahead/event/18910918_0400_000|1891-09-18T04:--:--|37.850|27.384||AHEAD|EPICAv1.1|TAXE003||Mw|6.24|EPICAv1.1|Soke|earthquake
+quakeml:eu.ahead/event/18910928_0000_000|1891-09-28|38.533|25.567||AHEAD|EPICAv1.1|TAXE003||Mw|5.89|EPICAv1.1|Psara|earthquake
+quakeml:eu.ahead/event/18911113_2315_000|1891-11-13T23:15:--|38.455|27.390||AHEAD|EPICAv1.1|TAXE003||Mw|5.77|EPICAv1.1|Izmir|earthquake
+quakeml:eu.ahead/event/18911129_0000_000|1891-11-29|45.780|24.150||AHEAD|EPICAv1.1|ZIAL988||Mw|3.80|EPICAv1.1|NAGYSZEBEN|earthquake
+quakeml:eu.ahead/event/18920109_0815_000|1892-01-09T08:15:--|39.700|22.489||AHEAD|EPICAv1.1|KOUS001||Mw|5.84|EPICAv1.1|Larisa|earthquake
+quakeml:eu.ahead/event/18921005_2000_000|1892-10-05T20:--:--|42.022|25.000||AHEAD|EPICAv1.1|BGMDB010; SHELE998||Mw|5.24|EPICAv1.1|[Bulgaria]|earthquake
+quakeml:eu.ahead/event/18921014_0454_000|1892-10-14T04:54:--|43.800|27.101||AHEAD|EPICAv1.1|GLARA994a; ONAL999||Mw|5.79|EPICAv1.1|Isperich|earthquake
+quakeml:eu.ahead/event/18921115_0900_000|1892-11-15T09:--:--|44.300|27.300|25|AHEAD|EPICAv1.1|GRAL978||Mw|4.46|EPICAv1.1|83 Balk.reg.|earthquake
+quakeml:eu.ahead/event/18921227_0700_000|1892-12-27T07:--:--|37.757|26.976||AHEAD|EPICAv1.1|TAXE003; SOYAL981||Mw|5.90|EPICAv1.1|Samos|earthquake
+quakeml:eu.ahead/event/18930209_1800_000|1893-02-09T18:--:--|40.589|25.526||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.84|EPICAv1.1|Samothrace|earthquake
+quakeml:eu.ahead/event/18930312_0000_000|1893-03-12|38.062|26.555||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|5.80|EPICAv1.1|Samos|earthquake
+quakeml:eu.ahead/event/18930408_1347_000|1893-04-08T13:47:--|44.300|21.300||AHEAD|EPICAv1.1|HERA995||Mw|6.42|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18930408_1354_000|1893-04-08T13:54:--|44.300|21.300||AHEAD|EPICAv1.1|HERA995||Mw|5.44|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18930408_1409_000|1893-04-08T14:09:--|44.200|21.300||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18930408_1641_000|1893-04-08T16:41:--|44.200|21.400||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18930409_0050_000|1893-04-09T00:50:--|44.200|21.200||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18930410_0229_000|1893-04-10T02:29:--|43.800|21.200||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18930410_2257_000|1893-04-10T22:57:--|44.100|21.200||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18930417_0000_000|1893-04-17|37.732|20.828||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.34|EPICAv1.1|Keri|earthquake
+quakeml:eu.ahead/event/18930422_1012_000|1893-04-22T10:12:--|44.200|21.200||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18930423_1736_000|1893-04-23T17:36:--|44.200|21.300||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18930429_2245_000|1893-04-29T22:45:--|44.200|21.200||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18930501_1718_000|1893-05-01T17:18:--|45.700|26.600|120|AHEAD|EPICAv1.1|ONAL999||Mw|6.20|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18930502_0700_000|1893-05-02T07:--:--|41.100|20.800||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|Ohrid|earthquake
+quakeml:eu.ahead/event/18930502_1515_000|1893-05-02T15:15:--|41.100|20.800||AHEAD|EPICAv1.1|SUKO975||Mw|6.24|EPICAv1.1|Ohrid|earthquake
+quakeml:eu.ahead/event/18930520_2042_000|1893-05-20T20:42:--|44.300|21.200||AHEAD|EPICAv1.1|HERA995||Mw|5.77|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18930523_2202_000|1893-05-23T22:02:--|38.310|23.250||AHEAD|EPICAv1.1|PAPA003||Mw|6.20|EPICAv1.1|Thebes|earthquake
+quakeml:eu.ahead/event/18930530_1910_000|1893-05-30T19:10:--|44.200|21.100||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18930531_1913_000|1893-05-31T19:13:--|44.200|21.200||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18930614_0000_000|1893-06-14|40.127|19.853||AHEAD|EPICAv1.1|SUKO975; PAPA003||Mw|6.62|EPICAv1.1|Kudhës|earthquake
+quakeml:eu.ahead/event/18930724_0000_000|1893-07-24|41.400|26.400||AHEAD|EPICAv1.1|SOYAL981||Mw|6.22|EPICAv1.1|Dimetoka (Greece) and Edirne|earthquake
+quakeml:eu.ahead/event/18930727_1954_000|1893-07-27T19:54:--|44.200|21.200||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18930817_1445_000|1893-08-17T14:45:--|45.700|26.600|100|AHEAD|EPICAv1.1|SHEB977; ONAL999||Mw|7.10|EPICAv1.1|[Vrancea deep]|earthquake
+quakeml:eu.ahead/event/18930904_1329_000|1893-09-04T13:29:--|43.700|21.400||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18930908_0038_000|1893-09-08T00:38:--|43.800|21.300||AHEAD|EPICAv1.1|HERA995||Mw|5.77|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18930910_0342_000|1893-09-10T03:42:--|45.700|26.600|99.9|AHEAD|EPICAv1.1|SHEB977; ONAL999||Mw|6.50|EPICAv1.1|[Vrancea deep]|earthquake
+quakeml:eu.ahead/event/18931213_0000_000|1893-12-13|44.600|18.800||AHEAD|EPICAv1.1|HERA995||Mw|4.79|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18931219_0300_000|1893-12-19T03:--:--|44.600|18.800||AHEAD|EPICAv1.1|HERA995||Mw|4.79|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18931230_0335_000|1893-12-30T03:35:--|46.000|26.700|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|3.48|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18940119_0925_000|1894-01-19T08:25:--|45.300|24.600|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|3.80|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18940301_1525_000|1894-03-01T15:25:--|45.700|26.600|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18940304_0635_000|1894-03-04T06:35:--|45.700|26.600|130|AHEAD|EPICAv1.1|ONAL999||Mw|6.50|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18940311_0630_000|1894-03-11T06:30:--|45.500|27.700|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|3.15|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18940316_0214_000|1894-03-16T02:14:--|43.700|21.800||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18940316_0244_000|1894-03-16T02:44:--|44.100|21.200||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18940317_2000_000|1894-03-17T20:--:--|45.700|26.600|100|AHEAD|EPICAv1.1|ONAL999||Mw|5.40|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18940318_0050_000|1894-03-18T00:50:--|45.700|26.600||AHEAD|EPICAv1.1|ONAL999||||||earthquake
+quakeml:eu.ahead/event/18940318_1250_000|1894-03-18T12:50:--|45.700|27.200|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|3.15|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18940324_1930_000|1894-03-24T19:30:--|45.600|27.200|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|3.15|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18940406_0000_000|1894-04-06|41.300|19.500||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|Durres|earthquake
+quakeml:eu.ahead/event/18940420_1852_000|1894-04-20T18:52:--|38.600|23.209||AHEAD|EPICAv1.1|ALBPA004; PAPA003||Mw|6.77|EPICAv1.1|Locris-Central Greece|earthquake
+quakeml:eu.ahead/event/18940427_2115_000|1894-04-27T21:15:--|38.716|22.959||AHEAD|EPICAv1.1|ALBPA004; PAPA003||Mw|6.91|EPICAv1.1|Locris-Central Greece|earthquake
+quakeml:eu.ahead/event/18940511_1545_000|1894-05-11T15:45:--|45.300|25.200|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|3.15|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18940629_0000_000|1894-06-29|40.200|26.400||AHEAD|EPICAv1.1|SOYAL981|||||Istanbul and Edirne|earthquake
+quakeml:eu.ahead/event/18940705_0800_000|1894-07-05T08:--:--|42.475|22.828||AHEAD|EPICAv1.1|BGMDB010; GRAL978||Mw|4.93|EPICAv1.1|[Bulgaria]|earthquake
+quakeml:eu.ahead/event/18940710_1833_000|1894-07-10T18:33:--|40.943|29.039||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.71|EPICAv1.1|Priguiponisia|earthquake
+quakeml:eu.ahead/event/18940803_0000_000|1894-08-03|40.800|29.000||AHEAD|EPICAv1.1|SOYAL981|||||Canakkale, Edirne|earthquake
+quakeml:eu.ahead/event/18940823_0000_000|1894-08-23|40.270|21.520||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.94|EPICAv1.1|Siatista|earthquake
+quakeml:eu.ahead/event/18940831_1220_000|1894-08-31T12:20:--|45.700|26.600|130|AHEAD|EPICAv1.1|SHEB977; ONAL999||Mw|7.10|EPICAv1.1|[Vrancea deep]|earthquake
+quakeml:eu.ahead/event/18941031_1130_000|1894-10-31T11:30:--|45.200|24.000|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|3.15|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18941125_2150_000|1894-11-25T21:50:--|42.163|23.065||AHEAD|EPICAv1.1|BGMDB010; SHELE998||Mw|5.61|EPICAv1.1|[Bulgaria]|earthquake
+quakeml:eu.ahead/event/18941125_2230_000|1894-11-25T22:30:--|42.202|23.228||AHEAD|EPICAv1.1|BGMDB010; SHELE998||Mw|5.76|EPICAv1.1|[Bulgaria]|earthquake
+quakeml:eu.ahead/event/18941126_0140_000|1894-11-26T01:40:--|42.107|23.195||AHEAD|EPICAv1.1|BGMDB010; HERA995||Mw|5.87|EPICAv1.1|[Bulgaria]|earthquake
+quakeml:eu.ahead/event/18941208_2250_000|1894-12-08T22:50:--|42.301|22.975||AHEAD|EPICAv1.1|BGMDB010; SHELE998||Mw|5.55|EPICAv1.1|[Bulgaria]|earthquake
+quakeml:eu.ahead/event/18941210_1406_000|1894-12-10T14:06:--|43.900|21.200||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18941219_2230_000|1894-12-19T21:30:--|45.000|21.700|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18941220_1105_000|1894-12-20T11:05:--|42.245|23.505||AHEAD|EPICAv1.1|BGMDB010; SHELE998||Mw|5.67|EPICAv1.1|[Bulgaria]|earthquake
+quakeml:eu.ahead/event/18950000_0000_000|1895------|38.600|27.100||AHEAD|EPICAv1.1|SOYAL981|||||Menemen - Izmir|earthquake
+quakeml:eu.ahead/event/18950107_1840_000|1895-01-07T18:40:--|42.446|23.987||AHEAD|EPICAv1.1|BGMDB010; GRAL978||Mw|5.56|EPICAv1.1|[Bulgaria]|earthquake
+quakeml:eu.ahead/event/18950107_1910_000|1895-01-07T19:10:--|42.108|23.200||AHEAD|EPICAv1.1|BGMDB010; SHELE998||Mw|5.36|EPICAv1.1|[Bulgaria]|earthquake
+quakeml:eu.ahead/event/18950121_0000_000|1895-01-21|40.400|29.700||AHEAD|EPICAv1.1|SOYAL981||Mw|5.02|EPICAv1.1|Iznik|earthquake
+quakeml:eu.ahead/event/18950205_1504_000|1895-02-05T15:04:--|45.700|26.600|150|AHEAD|EPICAv1.1|ONAL999||Mw|5.40|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18950314_0000_000|1895-03-14|40.400|26.700||AHEAD|EPICAv1.1|SOYAL981|||||Gelibolu, Edirne|earthquake
+quakeml:eu.ahead/event/18950513_0000_000|1895-05-13|40.127|19.783||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.15|EPICAv1.1|Chimara|earthquake
+quakeml:eu.ahead/event/18950514_0000_000|1895-05-14|39.385|20.519||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.47|EPICAv1.1|Dragoumi|earthquake
+quakeml:eu.ahead/event/18950515_0000_000|1895-05-15|39.500|20.500||AHEAD|EPICAv1.1|SUKO975||Mw|6.24|EPICAv1.1|Filiates|earthquake
+quakeml:eu.ahead/event/18950516_1805_000|1895-05-16T18:05:--|45.700|27.200|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|2.82|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18950616_0955_000|1895-06-16T09:55:--|44.200|21.200||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18950621_1000_000|1895-06-21T10:--:--|44.100|20.100||AHEAD|EPICAv1.1|HERA995||Mw|5.77|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18950806_0200_000|1895-08-06T02:--:--|41.100|19.500||AHEAD|EPICAv1.1|SUKO975||Mw|6.24|EPICAv1.1|Durres|earthquake
+quakeml:eu.ahead/event/18950819_1206_000|1895-08-19T12:06:--|37.873|27.934||AHEAD|EPICAv1.1|TAXE003; PAPA003||Mw|6.55|EPICAv1.1|Aydin|earthquake
+quakeml:eu.ahead/event/18950905_0000_000|1895-09-05|39.700|20.700||AHEAD|EPICAv1.1|SUKO975||Mw|6.24|EPICAv1.1|Ioannina|earthquake
+quakeml:eu.ahead/event/18951008_0000_000|1895-10-08|42.100|19.500||AHEAD|EPICAv1.1|SUKO975||Mw|5.14|EPICAv1.1|Shkoder|earthquake
+quakeml:eu.ahead/event/18951114_0000_000|1895-11-14|39.100|27.100||AHEAD|EPICAv1.1|SOYAL981||Mw|6.22|EPICAv1.1|Bergama, Izmir|earthquake
+quakeml:eu.ahead/event/18951119_0744_000|1895-11-19T07:44:--|45.700|26.600|130|AHEAD|EPICAv1.1|ONAL999||Mw|5.10|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18951227_0426_000|1895-12-27T04:26:--|45.700|26.600|99.9|AHEAD|EPICAv1.1|ONAL999||Mw|4.90|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18960210_0056_000|1896-02-10T00:56:--|41.300|19.500||AHEAD|EPICAv1.1|HERA995||Mw|5.89|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18960210_1147_000|1896-02-10T11:47:--|40.700|20.700||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|[Eastern Albania]|earthquake
+quakeml:eu.ahead/event/18960210_1440_000|1896-02-10T14:40:--|41.100|20.100||AHEAD|EPICAv1.1|HERA995||Mw|6.24|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18960211_1820_000|1896-02-11T18:20:--|40.900|20.700||AHEAD|EPICAv1.1|SUKO975||Mw|6.24|EPICAv1.1|Ohrid|earthquake
+quakeml:eu.ahead/event/18960211_2036_000|1896-02-11T20:36:--|40.900|20.700||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|[Eastern Albania]|earthquake
+quakeml:eu.ahead/event/18960311_2300_000|1896-03-11T23:--:--|45.700|26.600|150|AHEAD|EPICAv1.1|ONAL999||Mw|6.60|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18960315_1100_000|1896-03-15T11:--:--|41.800|19.600||AHEAD|EPICAv1.1|SUKO975||Mw|5.14|EPICAv1.1|Shëngjin|earthquake
+quakeml:eu.ahead/event/18960318_0313_000|1896-03-18T03:13:--|40.100|20.100||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|Gjirokastër|earthquake
+quakeml:eu.ahead/event/18960416_0945_000|1896-04-16T09:45:--|39.300|29.200||AHEAD|EPICAv1.1|SOYAL981||Mw|6.22|EPICAv1.1|Emet and vicinity|earthquake
+quakeml:eu.ahead/event/18960602_1754_000|1896-06-02T17:54:--|40.700|20.700||AHEAD|EPICAv1.1|SUKO975||Mw|5.71|EPICAv1.1|Korçë|earthquake
+quakeml:eu.ahead/event/18960626_0000_000|1896-06-26|36.800|28.300||AHEAD|EPICAv1.1|SOYAL981|||||Marmaris and vicinity|earthquake
+quakeml:eu.ahead/event/18960727_0545_000|1896-07-27T04:46:--|45.200|20.900||AHEAD|EPICAv1.1|HERA995||Mw|5.11|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18960804_1847_000|1896-08-04T18:47:--|41.500|20.500||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|[Eastern Albania]|earthquake
+quakeml:eu.ahead/event/18960804_1952_000|1896-08-04T19:52:--|41.500|20.500||AHEAD|EPICAv1.1|HERA995||Mw|5.89|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18960804_2017_000|1896-08-04T20:17:--|41.500|20.500||AHEAD|EPICAv1.1|HERA995||Mw|5.89|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18960928_0000_000|1896-09-28|41.149|20.750||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.21|EPICAv1.1|Ohrid|earthquake
+quakeml:eu.ahead/event/18961019_0350_000|1896-10-19T03:50:--|42.259|23.940||AHEAD|EPICAv1.1|BGMDB010; SHELE998||Mw|5.17|EPICAv1.1|[Bulgaria]|earthquake
+quakeml:eu.ahead/event/18961027_0000_000|1896-10-27|36.625|28.200||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|5.88|EPICAv1.1|Rhodos|earthquake
+quakeml:eu.ahead/event/18961113_0000_000|1896-11-13|37.800|27.800||AHEAD|EPICAv1.1|SOYAL981|||||Aydin|earthquake
+quakeml:eu.ahead/event/18961113_0456_000|1896-11-13T04:56:--|39.700|20.700||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|Ioannina|earthquake
+quakeml:eu.ahead/event/18961124_1850_000|1896-11-24T18:50:--|45.700|26.600|100|AHEAD|EPICAv1.1|ONAL999||Mw|6.10|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18961229_0351_000|1896-12-29T03:51:--|39.700|20.700||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|Ioannina|earthquake
+quakeml:eu.ahead/event/18970117_0000_000|1897-01-17|39.700|20.180||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.58|EPICAv1.1|Divre|earthquake
+quakeml:eu.ahead/event/18970117_0850_000|1897-01-17T08:50:--|45.700|26.600|100|AHEAD|EPICAv1.1|ONAL999||Mw|5.00|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18970203_0400_000|1897-02-03T04:--:--|42.600|21.900|7|AHEAD|EPICAv1.1|SHELE998||Mw|5.53|EPICAv1.1|Serbia|earthquake
+quakeml:eu.ahead/event/18970207_1220_000|1897-02-07T12:20:--|39.750|31.100||AHEAD|EPICAv1.1|SOYAL981||Mw|5.02|EPICAv1.1|Eskisehir|earthquake
+quakeml:eu.ahead/event/18970305_1810_000|1897-03-05T18:10:--|40.500|19.500||AHEAD|EPICAv1.1|SUKO975||Mw|5.71|EPICAv1.1|Vlore|earthquake
+quakeml:eu.ahead/event/18970306_0408_000|1897-03-06T04:08:--|45.600|27.600|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|3.48|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18970314_0930_000|1897-03-14T09:30:--|40.400|29.100||AHEAD|EPICAv1.1|SOYAL981|||||Gemlik, Bursa|earthquake
+quakeml:eu.ahead/event/18970500_0000_000|1897-05---|36.800|28.300||AHEAD|EPICAv1.1|SOYAL981|||||Marmaris - Mugla and Rhodos|earthquake
+quakeml:eu.ahead/event/18970517_2052_000|1897-05-17T20:52:--|45.100|25.450|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|3.15|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18970630_1400_000|1897-06-30T14:--:--|39.500|21.000||AHEAD|EPICAv1.1|SUKO975||Mw|5.71|EPICAv1.1|Ioannina|earthquake
+quakeml:eu.ahead/event/18970720_0720_000|1897-07-20T07:20:--|45.700|26.600|100|AHEAD|EPICAv1.1|ONAL999||Mw|5.00|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18970924_1426_000|1897-09-24T14:26:--|45.700|26.600|130|AHEAD|EPICAv1.1|ONAL999||Mw|5.40|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18971125_0000_000|1897-11-25|44.700|26.600|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|3.48|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18971205_2120_000|1897-12-05T21:20:--|38.875|28.259||AHEAD|EPICAv1.1|TAXE003||Mw|5.89|EPICAv1.1|Gencelli|earthquake
+quakeml:eu.ahead/event/18971207_0000_000|1897-12-07|37.950|28.667||AHEAD|EPICAv1.1|TAXE003; SOYAL981||Mw|5.96|EPICAv1.1|Gencelli|earthquake
+quakeml:eu.ahead/event/18971218_0000_000|1897-12-18|37.783|29.083||AHEAD|EPICAv1.1|TAXE003||Mw|6.24|EPICAv1.1|Denizli|earthquake
+quakeml:eu.ahead/event/18971219_0000_000|1897-12-19|37.950|28.667||AHEAD|EPICAv1.1|TAXE003||Mw|5.89|EPICAv1.1|Gencelli|earthquake
+quakeml:eu.ahead/event/18971226_0705_000|1897-12-26T07:05:--|40.100|30.000||AHEAD|EPICAv1.1|SOYAL981||Mw|5.02|EPICAv1.1|Bilecik, Osmaneli|earthquake
+quakeml:eu.ahead/event/18980129_1700_000|1898-01-29T17:--:--|39.422|28.061||AHEAD|EPICAv1.1|TAXE003; SOYAL981||Mw|6.74|EPICAv1.1|Balikesir|earthquake
+quakeml:eu.ahead/event/18980200_0000_000|1898-02---|37.900|28.000||AHEAD|EPICAv1.1|SOYAL981|||||Aydin|earthquake
+quakeml:eu.ahead/event/18980211_1800_000|1898-02-11T18:--:--|40.900|20.700||AHEAD|EPICAv1.1|SUKO975||Mw|5.89|EPICAv1.1|[Ohrid]|earthquake
+quakeml:eu.ahead/event/18980420_0535_000|1898-04-20T05:35:--|42.444|24.478||AHEAD|EPICAv1.1|BGMDB010; SHELE998||Mw|5.34|EPICAv1.1|[Bulgaria]|earthquake
+quakeml:eu.ahead/event/18980602_2140_000|1898-06-02T21:40:--|37.600|22.600|90|AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|7.00|EPICAv1.1|Tripole|earthquake
+quakeml:eu.ahead/event/18980731_0540_000|1898-07-31T05:40:--|39.667|20.850||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.45|EPICAv1.1|Jannena|earthquake
+quakeml:eu.ahead/event/18981021_2045_000|1898-10-21T20:45:--|45.300|25.200|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|3.48|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18981026_1532_000|1898-10-26T15:32:--|44.700|26.600|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|3.15|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18981114_1144_000|1898-11-14T11:44:--|45.700|26.600|100|AHEAD|EPICAv1.1|ONAL999||Mw|4.70|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18990122_0956_000|1899-01-22T09:56:--|37.200|21.600||AHEAD|EPICAv1.1|PAPA003||Mw|6.50|EPICAv1.1|Kyparissia|earthquake
+quakeml:eu.ahead/event/18990500_0000_000|1899-05---|40.200|29.100||AHEAD|EPICAv1.1|SOYAL981|||||Bursa|earthquake
+quakeml:eu.ahead/event/18990529_2240_000|1899-05-29T22:40:--|42.203|24.293||AHEAD|EPICAv1.1|BGMDB010; SHELE998||Mw|4.81|EPICAv1.1|[Bulgaria]|earthquake
+quakeml:eu.ahead/event/18990920_0222_000|1899-09-20T02:22:--|37.880|28.083||AHEAD|EPICAv1.1|UNITH003; PAPA003||Mw|6.67|EPICAv1.1|Nazilli|earthquake
+quakeml:eu.ahead/event/18990921_0800_000|1899-09-21T08:--:--|42.175|23.775||AHEAD|EPICAv1.1|BGMDB010; SHELE998||Mw|5.27|EPICAv1.1|[Bulgaria]|earthquake
+quakeml:eu.ahead/event/18991010_1414_000|1899-10-10T14:14:--|45.400|26.300|9.9|AHEAD|EPICAv1.1|ONAL999||Mw|3.15|EPICAv1.1||earthquake
+quakeml:eu.ahead/event/18991200_0000_000|1899-12---|37.750|29.100||AHEAD|EPICAv1.1|SOYAL981|||||Denizli|earthquake
+quakeml:eu.ahead/event/18991220_1928_000|1899-12-20T17:28:--|44.800|28.200|50|AHEAD|EPICAv1.1|SHELE998||Mw|3.48|EPICAv1.1||earthquake

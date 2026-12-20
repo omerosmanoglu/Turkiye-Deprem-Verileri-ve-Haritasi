@@ -1,0 +1,35 @@
+Veri Kaynakları
+===================================
+Veri-1: Kandilli Deprem Hatası 
+	- Kaynak Dosya: http://www.koeri.boun.edu.tr/sismo/zeqdb/
+	- 17.04.1900 - 04.12.2026 568.563 adet deprem verisi SQL formatında
+	- Bu tarihten sonraki depremler'i procedure ile otomatik/manuel webden çekme şansı
+
+Veri-2: Türkiye ve Çevresinin Depremsel Kataloğu 1981
+	- M.Ö. 2100-31.12.1899 tarihleri arasındaki 996 adet deprem verisi
+	- Kaynak-1) Türkiye ve Çevresinin Depremsel Kataloğu (Deprem.gov.tr 1981).pdf
+		- Büyüklük olanlardan direkt büyüklük olmayanlardan MSK şiddet ölçeklerinden tahmini moment büyüklüğü (Mw) hesaplanmıştır.
+	
+
+Veri-3: AHEAD Deprem Verisi
+	- 1000-1899 Yılları arasındaki 944 adet deprem verisi
+	- https://www.emidius.eu/AHEAD/services/query_builder/
+	- https://www.emidius.eu/fdsnws/event/1/query?starttime=1000-01-01T00:00:00&endtime=1899-12-31T23:59:59&minlat=30.2887&maxlat=46.1782&minlon=18.3435&maxlon=48.5725&orderby=time-asc&limit=10000&format=text
+	
+	
+Veri-4: seismo.auth.gr MÖ 550-MS 1990.txt
+	- MÖ 550-MS 1899 Arasındaki 621 deprem verisi
+	- Kaynak URL: https://seismo.auth.gr/wp-content/uploads/2023/03/seiscat.dat
+	
+
+Not: Soysal, Seismo, AHEAD verisinde tarihler çakışma olduğundan M.Ö. 2100- 31.12.1899 arasındaki bazı depremler tekrarlanmış şekilde görünebilir.
+
+	
+Diğerleri
+===================================
+Veri-5: PAPAZACOS_KATALOG.txt
+Veri-6: Tarihsel_katalog2013_Hüseyin_Soysal_Kazım_Ergin.xlsx
+		- https://aperta.ulakbim.gov.tr/records/273768
+	
+Veri-7: Updated historical earthquake catalog of _zmir region (western An.pdf
+
